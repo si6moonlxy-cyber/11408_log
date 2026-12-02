@@ -1,6 +1,6 @@
-# 高数原图清单：第一章函数、极限、连续；第二章导数与微分；第三章微分中值定理与导数应用
+# 高数原图清单：第一章函数、极限、连续；第二章导数与微分；第三章微分中值定理与导数应用；第四章不定积分
 
-本目录存放高数手写笔记与草稿 ZIP，仅用于原始资料回查，不属于 Obsidian 正文笔记。ZIP 的 `partN` 是原始资料上传批次，不等于电子笔记的 P 编号：批次 1、2 对应第一章 P1 双文档；批次 3 对应第二章 P2 双文档；批次 4 对应第三章 P3 双文档。
+本目录存放高数手写笔记与草稿 ZIP，仅用于原始资料回查，不属于 Obsidian 正文笔记。ZIP 的 `partN` 是原始资料上传批次，不等于电子笔记的 P 编号：批次 1、2 对应第一章 P1 双文档；批次 3 对应第二章 P2 双文档；批次 4 对应第三章 P3 双文档；批次 5 对应第四章 P4 双文档。
 
 ## 归档与核对
 
@@ -12,7 +12,9 @@
 - `CCS-part3-draft.zip`：第二章草稿，12 张 JPG，原文件名序号 50–61。
 - `CCS-part4.zip`：第三章笔记，7 张 JPG，原文件名序号 202–208。
 - `CCS-part4-draft.zip`：第三章草稿及相邻章节复习，15 张 JPG，原文件名序号 209–223。
-- 八份 ZIP 共 77 张图片。第四批两份 ZIP 通过完整性检查，本批 22 张按文件内容哈希检查没有完全重复。前 55 张的核对结果沿用此前登记。
+- `CCS-part5.zip`：第四章笔记（首尾附相邻章节过渡），5 张 JPG，原文件名序号 280–284。
+- `CCS-part5-draft.zip`：第四章草稿，9 张 JPG，原文件名序号 271–279。
+- 十份 ZIP 共 91 张图片。第五批两份 ZIP 通过完整性检查，本批 14 张按文件内容哈希检查没有完全重复。前 77 张的核对结果沿用此前登记。
 - 下表按原文件名序号排列；ZIP 内存放顺序可能不同。归类表示已提取可辨主题，不代表每道涂改题都已核实。
 
 ## 条目清单
@@ -96,8 +98,22 @@
 | CCS-part4-draft.zip | 221 | Weixin Image_20261119142550_221_25.jpg | 对数不等式的导数法与中值定理法 → P3 推演 |
 | CCS-part4-draft.zip | 222 | Weixin Image_20261119142550_222_25.jpg | 对称不等式与辅助函数试算 → P3 知识链；局部涂改不作定论 |
 | CCS-part4-draft.zip | 223 | Weixin Image_20261119142550_223_25.jpg | 中值定理逆向使用、导数符号存在性 → P3 推演；末题条件不齐不立题 |
+| CCS-part5-draft.zip | 271 | Weixin Image_20261202172309_271_25.jpg | 基本积分、对数与反三角凑微分、二次根式 → P4 推演 |
+| CCS-part5-draft.zip | 272 | Weixin Image_20261202172309_272_25.jpg | 余弦幂、平方根式与指数根式换元 → P4 推演 |
+| CCS-part5-draft.zip | 273 | Weixin Image_20261202172309_273_25.jpg | 变量代换与多项式乘指数函数的分部积分 → P4 推演 |
+| CCS-part5-draft.zip | 274 | Weixin Image_20261202172309_274_25.jpg | 指数乘三角函数的循环分部积分 → P4 推演 |
+| CCS-part5-draft.zip | 275 | Weixin Image_20261202172309_275_25.jpg | 对数除以平方分母、对数三角式分部积分 → P4 推演 |
+| CCS-part5-draft.zip | 276 | Weixin Image_20261202172309_276_25.jpg | 二次式分母拆分、四次式凑微分、根式代换 → P4 推演 |
+| CCS-part5-draft.zip | 277 | Weixin Image_20261202172309_277_25.jpg | 分段原函数拼接、根式与反三角分部积分 → P4 推演 |
+| CCS-part5-draft.zip | 278 | Weixin Image_20261202172309_278_25.jpg | 反三角与对数复合式 → P4 推演；末题涂改未形成可核定结果 |
+| CCS-part5-draft.zip | 279 | Weixin Image_20261202172309_279_25.jpg | 抽象函数分部积分、反三角复合式与根式拼接 → P4 推演 |
+| CCS-part5.zip | 280 | Weixin Image_20261202172317_280_25.jpg | 第三章总结过渡；第四章原函数与存在性 → P4 主干 |
+| CCS-part5.zip | 281 | Weixin Image_20261202172317_281_25.jpg | 不定积分性质与基本公式 → P4 主干 |
+| CCS-part5.zip | 282 | Weixin Image_20261202172317_282_25.jpg | 第一、第二换元法与分部积分法 → P4 主干 |
+| CCS-part5.zip | 283 | Weixin Image_20261202172317_283_25.jpg | 有理式、三角有理式与简单无理式；不能用初等函数表示的不定积分示例 → P4 主干 |
+| CCS-part5.zip | 284 | Weixin Image_20261202172317_284_25.jpg | 第四章总结 → P4 导航；第五章标题仅作下章过渡 |
 
-正文归纳：第一章 [[MATH-P1-Knowledge]]、[[MATH-P1-Exercises]]；第二章 [[MATH-P2-Knowledge]]、[[MATH-P2-Exercises]]；第三章 [[MATH-P3-Knowledge]]、[[MATH-P3-Exercises]]。同章后续批次续写对应双文档。DeepSeek 对话只作题设和自述核对，不保存原始对话或附件到本目录。
+正文归纳：第一章 [[MATH-P1-Knowledge]]、[[MATH-P1-Exercises]]；第二章 [[MATH-P2-Knowledge]]、[[MATH-P2-Exercises]]；第三章 [[MATH-P3-Knowledge]]、[[MATH-P3-Exercises]]；第四章 [[MATH-P4-Knowledge]]、[[MATH-P4-Exercises]]。同章后续批次续写对应双文档。DeepSeek 对话只作题设和自述核对，不保存原始对话或附件到本目录。
 
 第二章草稿核对使用的 [DeepSeek 分享对话](https://chat.deepseek.com/share/vjjt4k5pb5e5p0pypl)。
 第三章草稿核对使用的 [DeepSeek 分享对话](https://chat.deepseek.com/share/se0z8p2q1fez5gawkw)。

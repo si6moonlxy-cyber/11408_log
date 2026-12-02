@@ -17,7 +17,7 @@ aliases:
 
 # 高数 Part 3｜微分中值定理与导数应用解题推演
 
-**定义与结论：** [[MATH-P3-Knowledge]]；**前章：** [[MATH-P2-Exercises]]。
+**定义与结论：** [[MATH-P3-Knowledge]]；**前章：** [[MATH-P2-Exercises]]；**后章：** [[MATH-P4-Exercises]]。
 
 ## 1. 中值定理的构造与逆向使用
 

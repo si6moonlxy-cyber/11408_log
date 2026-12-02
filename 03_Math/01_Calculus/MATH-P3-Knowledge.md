@@ -16,7 +16,7 @@ aliases:
 
 # 高数 Part 3｜微分中值定理与导数应用知识主干
 
-**证明与例题：** [[MATH-P3-Exercises]]；**前章：** [[MATH-P2-Knowledge]]。
+**证明与例题：** [[MATH-P3-Exercises]]；**前章：** [[MATH-P2-Knowledge]]；**后章：** [[MATH-P4-Knowledge]]。
 
 ## 复习总览：从局部导数到整体结论
 
