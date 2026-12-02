@@ -46,29 +46,29 @@ $$
 
 以下等式均在被积函数有定义的相应区间上成立，右侧省略的积分常数统一为 $+C$。幂函数的通式需在所取区间内保持实数意义；尤其 $\alpha=-1$ 单列为对数。
 
-| 被积函数 $f(x)$ | 一个原函数 $F(x)$ | 条件或识别点 |
-|---|---|---|
-| $x^\alpha$ | $x^{\alpha+1}/(\alpha+1)$ | $\alpha\ne-1$；按实数定义域取区间 |
-| $1/x$ | $\ln\lvert x\rvert$ | $x\ne0$ |
-| $e^x$ | $e^x$ | 全体实数 |
-| $a^x$ | $a^x/\ln a$ | $a>0$ 且 $a\ne1$ |
-| $\sin x$；$\cos x$ | $-\cos x$；$\sin x$ | 全体实数 |
-| $\sec^2x$；$\csc^2x$ | $\tan x$；$-\cot x$ | 在各自有定义的区间 |
-| $\sec x\tan x$；$\csc x\cot x$ | $\sec x$；$-\csc x$ | 在各自有定义的区间 |
-| $1/(1+x^2)$ | $\arctan x$ | 全体实数 |
-| $1/\sqrt{1-x^2}$ | $\arcsin x$ | $\lvert x\rvert<1$ |
+| 被积函数 $f(x)$                   | 一个原函数 $F(x)$              | 条件或识别点                  |
+| ----------------------------- | ------------------------- | ----------------------- |
+| $x^\alpha$                    | $x^{\alpha+1}/(\alpha+1)$ | $\alpha\ne-1$；按实数定义域取区间 |
+| $1/x$                         | $\ln\lvert x\rvert$       | $x\ne0$                 |
+| $e^x$                         | $e^x$                     | 全体实数                    |
+| $a^x$                         | $a^x/\ln a$               | $a>0$ 且 $a\ne1$         |
+| $\sin x$；$\cos x$             | $-\cos x$；$\sin x$        | 全体实数                    |
+| $\sec^2x$；$\csc^2x$           | $\tan x$；$-\cot x$        | 在各自有定义的区间               |
+| $\sec x\tan x$；$\csc x\cot x$ | $\sec x$；$-\csc x$        | 在各自有定义的区间               |
+| $1/(1+x^2)$                   | $\arctan x$               | 全体实数                    |
+| $1/\sqrt{1-x^2}$              | $\arcsin x$               | $\lvert x\rvert<1$      |
 
 含正参数 $a>0$ 的根式、二次式公式也应成对比较：
 
-| 被积函数 | 一个原函数 | 所取区间 |
-|---|---|---|
-| $1/(a^2+x^2)$ | $\arctan(x/a)/a$ | 全体实数 |
-| $1/\sqrt{a^2-x^2}$ | $\arcsin(x/a)$ | $\lvert x\rvert<a$ |
-| $1/(x^2-a^2)$ | $\ln\left\lvert\frac{x-a}{x+a}\right\rvert/(2a)$ | 避开 $x=\pm a$ |
-| $1/\sqrt{x^2+a^2}$ | $\ln\left\lvert x+\sqrt{x^2+a^2}\right\rvert$ | 全体实数 |
-| $1/\sqrt{x^2-a^2}$ | $\ln\left\lvert x+\sqrt{x^2-a^2}\right\rvert$ | $x>a$ 或 $x<-a$，各自取常数 |
-| $\sec x$ | $\ln\lvert\sec x+\tan x\rvert$ | $\cos x\ne0$ 的各区间 |
-| $\csc x$ | $-\ln\lvert\csc x+\cot x\rvert$ | $\sin x\ne0$ 的各区间 |
+| 被积函数               | 一个原函数                                            | 所取区间                 |
+| ------------------ | ------------------------------------------------ | -------------------- |
+| $1/(a^2+x^2)$      | $\arctan(x/a)/a$                                 | 全体实数                 |
+| $1/\sqrt{a^2-x^2}$ | $\arcsin(x/a)$                                   | $\lvert x\rvert<a$   |
+| $1/(x^2-a^2)$      | $\ln\left\lvert\frac{x-a}{x+a}\right\rvert/(2a)$ | 避开 $x=\pm a$         |
+| $1/\sqrt{x^2+a^2}$ | $\ln\left\lvert x+\sqrt{x^2+a^2}\right\rvert$    | 全体实数                 |
+| $1/\sqrt{x^2-a^2}$ | $\ln\left\lvert x+\sqrt{x^2-a^2}\right\rvert$    | $x>a$ 或 $x<-a$，各自取常数 |
+| $\sec x$           | $\ln\lvert\sec x+\tan x\rvert$                   | $\cos x\ne0$ 的各区间    |
+| $\csc x$           | $-\ln\lvert\csc x+\cot x\rvert$                  | $\sin x\ne0$ 的各区间    |
 
 对数中的绝对值来自 $d\ln|u|=du/u$，不可因只在正半轴练过题就省去。公式并非机械套用：有参数或根式时，先写清 $a$ 与 $x$ 的范围。
 
