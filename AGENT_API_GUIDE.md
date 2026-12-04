@@ -107,8 +107,14 @@
   status: "reserved"
   test_strategy: "个人笔记建立后，依据已核实的机制与算法流程测试"
 - path: "04_408/04_Computer_Network"
-  desc: "408 计算机网络"
-  status: "reserved"
-  test_strategy: "个人笔记建立后，依据已核实的协议和计算过程测试"
+  desc: "408 计算机网络 P1：网络概述、交换方式、分类与性能指标入门"
+  status: "active"
+  knowledge: "CN-P1-Knowledge.md"
+  exercises: "CN-P1-Exercises.md"
+  test_strategy: "按网络划分维度、设备层次和转发单位辨析，并用统一算例复盘交换时延"
+- path: "00_Assets/screenshots/408/CN"
+  desc: "计算机网络手写原图与课程截图，按 manifest.md 回查"
+  status: "active"
+  test_strategy: "从已核对的电子笔记复习，使用原图核对算例条件"
 # -Knowledge.md 与 -Code-Exercises.md 是语义类型，文件名仍保留学科前缀。
 # 原图不嵌入正文；只有原图明确标错、用户明确指出，或完整题目与过程能核实时才标记“我的错误”。

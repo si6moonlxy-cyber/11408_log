@@ -17,6 +17,7 @@
 | 复习数据结构第 5–6 章（树与图） | [知识主干](04_408/01_Data_Structure/DS-P2-Knowledge.md) → [代码与习题](04_408/01_Data_Structure/DS-P2-Code-Exercises.md) |
 | 复习数据结构第 7 章（查找） | [知识主干](04_408/01_Data_Structure/DS-P3-Knowledge.md) → [代码与习题](04_408/01_Data_Structure/DS-P3-Code-Exercises.md) |
 | 复习数据结构第 8 章（排序） | [内部排序速查与知识主干](04_408/01_Data_Structure/DS-P4-Knowledge.md) → [代码与习题](04_408/01_Data_Structure/DS-P4-Code-Exercises.md) |
+| 复习计算机网络概述与交换时延 | [知识主干](04_408/04_Computer_Network/CN-P1-Knowledge.md) ↔ [解题推演](04_408/04_Computer_Network/CN-P1-Exercises.md) · [计网原图清单](00_Assets/screenshots/408/CN/manifest.md) |
 | 复习英语 | [英语导航](02_English/EN-MOC.md) · [单词](02_English/01_Vocabulary/EN-Vocabulary.md) · [短语](02_English/01_Vocabulary/EN-Vocabulary-Phrases.md) · [语法知识](02_English/02_Syntax/EN-Syntax-Knowledge.md) · [例句与练习](02_English/02_Syntax/EN-Syntax.md) · [阅读基础](02_English/03_Reading/EN-Reading-Foundation.md) · [发音](02_English/05_Context_Boost/EN-Context-Boost.md) |
 | 查原图及处理状态 | [数据结构原图清单](00_Assets/screenshots/408/DS/manifest.md) |
 
