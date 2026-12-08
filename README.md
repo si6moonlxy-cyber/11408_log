@@ -27,14 +27,14 @@
 11408/
 ├── 00_Assets/                 # 原始资料：ZIP、文本、本地 PDF；不嵌入笔记
 │   ├── screenshots/408/DS/    # 四份原图 ZIP + manifest
-│   ├── screenshots/math/CCS/ # CCS-partN.zip、CCS-partN-draft.zip 与 manifest
+│   ├── screenshots/math/CCS/  # CCS-partN.zip、CCS-partN-draft.zip 与 manifest
 │   ├── texts/politics/        # 政治原典文本
 │   └── pdfs/politics/         # 仅本地，不入 Git
 ├── 01_Politics/               # 00_Readings 与四门考纲分轨
 ├── 02_English/                # 词汇、句法、阅读、写作、语境复习
 ├── 03_Math/                   # 数二主线：高数、线代；概率目录保留
 ├── 04_408/                    # 数据结构、计组、操作系统、计算机网络
-├── 99_System/                # 笔记整理 Schema 与摄入 SOP
+├── 99_System/                 # 笔记整理 Schema 与摄入 SOP
 ├── scripts/                   # 本地及 CI 校验
 ├── STUDY_PLAN.md              # 当前目标、阶段安排与核对事项
 ├── AGENT_API_GUIDE.md         # 根目录 YAML 路由指南

@@ -45,15 +45,15 @@
 
 ### 2.2 学科路由表
 
-| 学科 | 代号 | 笔记目录 | 原图目录 | 学科规则 | 状态 |
-|---|---|---|---|---|---|
-| 数据结构 | `DS` | `04_408/01_Data_Structure/` | `00_Assets/screenshots/408/DS/` | `04_408/01_Data_Structure/README.md` | 已初始化 |
-| 计算机组成原理 | `CO` | `04_408/02_Computer_Organization/` | `00_Assets/screenshots/408/CO/` | `04_408/02_Computer_Organization/README.md` | 未初始化 |
-| 操作系统 | `OS` | `04_408/03_Operating_System/` | `00_Assets/screenshots/408/OS/` | `04_408/03_Operating_System/README.md` | 未初始化 |
-| 计算机网络 | `CN` | `04_408/04_Computer_Network/` | `00_Assets/screenshots/408/CN/` | `04_408/04_Computer_Network/README.md` | 已初始化 |
-| 数学（二） | `MATH` | `03_Math/` | `00_Assets/screenshots/math/<branch>/`（高数：`CCS/`） | `03_Math/README.md` | 高数 P1 函数、极限、连续；P2 导数、微分；P3 微分中值定理、导数应用；P4 不定积分双文档已建立；旧资料尚未逐项按数二核对 |
-| 英语（二） | `EN` | `02_English/` | `00_Assets/screenshots/english/` | `02_English/README.md` | 词汇与短语、语法知识与练习分篇；阅读基础与模板已建，写作预留 |
-| 政治 | `POL` | `01_Politics/` | `00_Assets/texts/politics/`、`00_Assets/pdfs/politics/` | `01_Politics/README.md` | 阅读笔记已初始化；考纲目录预建 |
+| 学科      | 代号     | 笔记目录                               | 原图目录                                                   | 学科规则                                        | 状态                                                                |
+| ------- | ------ | ---------------------------------- | ------------------------------------------------------ | ------------------------------------------- | ----------------------------------------------------------------- |
+| 数据结构    | `DS`   | `04_408/01_Data_Structure/`        | `00_Assets/screenshots/408/DS/`                        | `04_408/01_Data_Structure/README.md`        | 已初始化                                                              |
+| 计算机组成原理 | `CO`   | `04_408/02_Computer_Organization/` | `00_Assets/screenshots/408/CO/`                        | `04_408/02_Computer_Organization/README.md` | 未初始化                                                              |
+| 操作系统    | `OS`   | `04_408/03_Operating_System/`      | `00_Assets/screenshots/408/OS/`                        | `04_408/03_Operating_System/README.md`      | 未初始化                                                              |
+| 计算机网络   | `CN`   | `04_408/04_Computer_Network/`      | `00_Assets/screenshots/408/CN/`                        | `04_408/04_Computer_Network/README.md`      | 已初始化                                                              |
+| 数学（二）   | `MATH` | `03_Math/`                         | `00_Assets/screenshots/math/<branch>/`（高数：`CCS/`）      | `03_Math/README.md`                         | 高数 P1 函数、极限、连续；P2 导数、微分；P3 微分中值定理、导数应用；P4 不定积分双文档已建立；旧资料尚未逐项按数二核对 |
+| 英语（二）   | `EN`   | `02_English/`                      | `00_Assets/screenshots/english/`                       | `02_English/README.md`                      | 词汇与短语、语法知识与练习分篇；阅读基础与模板已建，写作预留                                    |
+| 政治      | `POL`  | `01_Politics/`                     | `00_Assets/texts/politics/`、`00_Assets/pdfs/politics/` | `01_Politics/README.md`                     | 阅读笔记已初始化；考纲目录预建                                                   |
 
 > 英语阅读分支保留证据与逻辑复盘及待启用模板，尚未开始长文或真题训练；写作分支及数学、政治考纲分支已按用户决策预建空目录。空目录只表达路由，不代表已学习或已核对教材；学科规则未建立前不新建具体笔记。政治 `00_Readings/` 是读书总结，四个考纲分支另立。
 
