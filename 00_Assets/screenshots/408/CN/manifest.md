@@ -1,4 +1,4 @@
-# 计算机网络原图清单（共 42 张）
+# 计算机网络原图清单（共 67 张）
 
 - `CN-part1.zip` 含 7 张手写原图，文件名序号 299–305。
 - `CN-part1-photo.zip` 含 10 张课程截图，文件名序号 107–116。
@@ -6,6 +6,8 @@
 - 本批归入电子笔记 CN-P1。手写笔记用于搭建知识主线，课程截图用于补足交换性能推演的题设和时序。
 
 - Part 2 共 25 张。手写 ZIP 含 6 张，photo ZIP 含 16 张课件截图和 3 张手推。两份 ZIP 通过完整性检查，与前批及本批做精确内容哈希对比，未发现重复。内容续入 CN-P1。
+
+- Part 3 共 25 张。手写笔记 318–323、草稿 324–325、课件 133–149。两份 ZIP 通过完整性检查，三批 67 张按 SHA-256 无重复。物理层归入 CN-P2，324 上半页与 CN-P1 封装推演重合。
 
 ## 图像索引
 
@@ -53,3 +55,28 @@
 | CN-part2-photo.zip | 312 | Weixin Image_20261208125818_312_25.jpg | 交换和单分组时延手推；页首数据结构归并草稿 |
 | CN-part2-photo.zip | 313 | Weixin Image_20261208125818_313_25.jpg | 分组流水、慢链路和时序手推 |
 | CN-part2-photo.zip | 314 | Weixin Image_20261208125818_314_25.jpg | 封装及层号索引的红笔订正 |
+| CN-part3-photo.zip | 133 | Weixin Image_20261211140116_133_2.png | 信源、信宿、信号、信道与双向线路 |
+| CN-part3-photo.zip | 134 | Weixin Image_20261211140116_134_2.png | 同一串数据的离散电平与连续波形 |
+| CN-part3-photo.zip | 135 | Weixin Image_20261211140116_135_2.png | 码元宽度、状态数与两种速率总览 |
+| CN-part3-photo.zip | 136 | Weixin Image_20261211140116_136_2.png | 两种带宽、单位与频带举例 |
+| CN-part3-photo.zip | 137 | Weixin Image_20261211140116_137_2.png | 奈氏、香农条件与码间串扰 |
+| CN-part3-photo.zip | 138 | Weixin Image_20261211140116_138_2.png | 信道容量总览与信噪比换算 |
+| CN-part3-photo.zip | 139 | Weixin Image_20261211173117_139_2.png | 变换器、反变换器及设备 |
+| CN-part3-photo.zip | 140 | Weixin Image_20261211173117_140_2.png | 五种编码波形和判读约定 |
+| CN-part3-photo.zip | 141 | Weixin Image_20261211173117_141_2.png | 2021 第 34 题及两种普通曼彻斯特读法 |
+| CN-part3-photo.zip | 142 | Weixin Image_20261211173117_142_2.png | 2015 第 34 题两种编码识别 |
+| CN-part3-photo.zip | 143 | Weixin Image_20261211173117_143_2.png | 五种编码的波形、自同步、冗余及抗干扰 |
+| CN-part3-photo.zip | 144 | Weixin Image_20261212202811_144_2.png | 2022 第 34 题四幅值 ASK |
+| CN-part3-photo.zip | 145 | Weixin Image_20261212202811_145_2.png | 编码、调制及 QAM 总览 |
+| CN-part3-photo.zip | 146 | Weixin Image_20261212202811_146_2.png | 编码三维比较与以太网 |
+| CN-part3-photo.zip | 147 | Weixin Image_20261213145634_147_2.png | 波长、频率、方向和绕射 |
+| CN-part3-photo.zip | 148 | Weixin Image_20261213145634_148_2.png | 接口四特性 |
+| CN-part3-photo.zip | 149 | Weixin Image_20261213145634_149_2.png | 集线器混合介质实例与教材口径 |
+| CN-part3.zip | 318 | Weixin Image_20261213151009_318_25.jpg | 通信五概念、码元与速率 |
+| CN-part3.zip | 319 | Weixin Image_20261213151009_319_25.jpg | 带宽、噪声、奈氏与香农、变换器 |
+| CN-part3.zip | 320 | Weixin Image_20261213151009_320_25.jpg | 五种编码和三种载波参数 |
+| CN-part3.zip | 321 | Weixin Image_20261213151009_321_25.jpg | QAM、双绞线、同轴电缆与光纤 |
+| CN-part3.zip | 322 | Weixin Image_20261213151009_322_25.jpg | 光纤、以太网命名、无线介质与接口 |
+| CN-part3.zip | 323 | Weixin Image_20261213151009_323_25.jpg | 中继器、集线器、冲突域与 5-4-3 |
+| CN-part3.zip | 324 | Weixin Image_20261213151009_324_25.jpg | P1 封装复盘、30 dB 及反求状态数 |
+| CN-part3.zip | 325 | Weixin Image_20261213151009_325_25.jpg | 两组奈氏速率手算 |
