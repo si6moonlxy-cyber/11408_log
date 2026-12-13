@@ -160,6 +160,8 @@ flowchart TB
 
 `final[u]` 只在选出 `u` 后改变；`dist[w]` 与 `path[w]` 则只在松弛成功时一起改变。数值推演应另按题目逐轮填写 `final/dist/path` 表。
 
+### 本轮应标记 i 还是 nex
+
 > [!danger] 我的错误（已证实）
 > 原图把选点之前的 `final[u]=true` 划掉了；此时还没有选出本轮顶点。下方循环虽先求得 `nex`，却又写了 `final[i]=true`，其中 `i` 是外层轮次变量，`nex` 才是本轮选中的顶点。应在确认 `nex` 有效且可达后写 `final[nex]=true`，再松弛从 `nex` 出发的边。
 

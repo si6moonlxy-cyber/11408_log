@@ -44,7 +44,7 @@ aliases:
 
 **知识点：** [[EN-Syntax-Knowledge#双宾语与宾补（Two Objects and Object Complements）]]。
 
-### 例题：缺少系动词
+### 缺少系动词
 
 **课堂原句：** Once again, I quite grateful for your warm reception.
 
@@ -54,7 +54,7 @@ aliases:
 
 **下次检查：** 找到形容词描述主语时，确认句中是否有相应的系动词。规则见 [[EN-Syntax-Knowledge#系动词与表语（Linking Verbs and Subject Complements）]]。
 
-### 例题：主动过去式前误加 was
+### 主动过去式前误加 was
 
 **课堂原句：** The figure was dramatically rose to 30 billion in 2020.
 
@@ -64,7 +64,7 @@ aliases:
 
 **下次检查：** 区分过去式、过去分词与助动词，不按“动词前都加 be”拼句。规则见 [[EN-Syntax-Topics#谓语完整性与主谓一致（Verb Phrase Completeness and Subject–Verb Agreement）]]。
 
-### 例题：进行结构缺少 are
+### 进行结构缺少 are
 
 **课堂原句：** Two girls seriously considering whether to join in the lecture.
 
@@ -74,7 +74,7 @@ aliases:
 
 **下次检查：** 区别 `-ing` 作修饰成分与构成完整进行谓语；此处补的是限定动词。规则见 [[EN-Syntax-Topics#谓语完整性与主谓一致（Verb Phrase Completeness and Subject–Verb Agreement）]]。
 
-### 例题：多余主语与主谓不一致
+### 多余主语与主谓不一致
 
 **课堂原句：** Other people's opinions it doesn't matter.
 
@@ -84,7 +84,7 @@ aliases:
 
 **下次检查：** 先找中心词与数，再检查是否重复放入代词。规则见 [[EN-Syntax-Topics#谓语完整性与主谓一致（Verb Phrase Completeness and Subject–Verb Agreement）]]。
 
-### 例题：宾语名词缺失
+### 宾语名词缺失
 
 **课堂原句：** They may illustrate some important in Chinese culture.
 
@@ -94,9 +94,9 @@ aliases:
 
 **下次检查：** 本句 `important` 是形容词，不能独自承担这里的宾语名词。规则见 [[EN-Syntax-Topics#谓语完整性与主谓一致（Verb Phrase Completeness and Subject–Verb Agreement）]]。
 
-### 例题：用时间线索定位一般过去
+### 用时间线索定位一般过去
 
-回看 [[EN-Syntax#例题：主动过去式前误加 was]] 的 `in 2020`：例句叙述过去时间点的上升事件，因此用 `rose`。手稿中的 `did` 是过去式的一般记号，不能将本句机械写成 `The figure did ...`。
+回看 [[EN-Syntax#主动过去式前误加 was]] 的 `in 2020`：例句叙述过去时间点的上升事件，因此用 `rose`。手稿中的 `did` 是过去式的一般记号，不能将本句机械写成 `The figure did ...`。
 
 **知识点：** [[EN-Syntax-Knowledge#时态总表]]。一般现在、一般将来、过去将来的形式见知识篇，本批只有讲解截图，没有这些形式的个人作答。
 
@@ -105,7 +105,7 @@ aliases:
 
 本节为手稿和课堂截图中的时态讲解、写作改错与阅读片段，没有个人作答记录。课件标注“考研写作”仅说明使用场景，不作为历年真题出处。
 
-### 例题：今早发现电影票
+### 今早发现电影票
 
 **课堂原句：** This morning I find a movie ticket in my pocket.
 
@@ -129,7 +129,7 @@ DeepSeek 把 `this morning` 一律说成已结束的过去时间、断言与 `ha
 
 核对依据：[Cambridge：Past simple and present perfect](https://assets.cambridge.org/97811076/99892/excerpt/9781107699892_excerpt.pdf)、[British Council：Past perfect](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/past-perfect?page=2)。
 
-### 例题：久未见面的 since 结构
+### 久未见面的 since 结构
 
 **课堂原句：** It is a long time since we met last time.
 
@@ -141,7 +141,7 @@ DeepSeek 把 `this morning` 一律说成已结束的过去时间、断言与 `ha
 
 **回到知识点：** [[EN-Syntax-Topics#时态选择与形式检查（Tense Choice and Verb Forms）]]；核对依据：[Cambridge：Since](https://dictionary.cambridge.org/grammar/british-grammar/since)。
 
-### 例题：will 后的 take place
+### will 后的 take place
 
 **课堂原句：** The activity will taken place from 9:00 am to 10:00 pm on the playground.
 
@@ -157,7 +157,7 @@ DeepSeek 把 `this morning` 一律说成已结束的过去时间、断言与 `ha
 
 进行形式见 [[EN-Syntax-Knowledge#同一个动作在哪个时间进行]]；核对依据：[Cambridge：Future continuous](https://dictionary.cambridge.org/grammar/british-grammar/future-continuous/)。
 
-### 例题：船上年轻人的动作描述
+### 船上年轻人的动作描述
 
 **课堂原句：** Two youngsters on the boat are leave their rubbish on the water.
 
@@ -172,7 +172,7 @@ DeepSeek 把 `this morning` 一律说成已结束的过去时间、断言与 `ha
 
 **回到知识点：** [[EN-Syntax-Knowledge#同一个动作在哪个时间进行]]。
 
-### 例题：电子词典的主谓一致
+### 电子词典的主谓一致
 
 **课堂原句：** The electronic dictionary enjoy a widespread popularity among people.
 
@@ -184,7 +184,7 @@ DeepSeek 把 `this morning` 一律说成已结束的过去时间、断言与 `ha
 
 **回到知识点：** [[EN-Syntax-Topics#谓语完整性与主谓一致（Verb Phrase Completeness and Subject–Verb Agreement）]]；搭配见 [[EN-Vocabulary-Phrases#enjoy widespread popularity]]。
 
-### 例题：actions 与 saying 的主谓一致
+### actions 与 saying 的主谓一致
 
 **课堂原句：** As the saying goes, actions speaks louder than words.
 

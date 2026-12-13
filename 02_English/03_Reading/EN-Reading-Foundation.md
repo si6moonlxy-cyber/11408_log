@@ -26,6 +26,8 @@ aliases: [英语阅读基础补丁包]
 
 ## 过去至今与未来的时间范围
 
+### 第 34 题片段中 unchanged 能否支持选项 B
+
 课堂阅读截图中的完整句为：`She says that, unlike those for basketball, the length of military uniforms has not changed for some time.` 其中 `has not changed for some time` 说明过去至今已有一段时间未变。
 
 同图题干问 `in the near future`，选项 B 写 `the design of military uniforms will remain unchanged`。仅凭上述句子，不能直接推出 B：一是“过去至今未变”换成了“未来不会变”，二是“长度”扩大为“设计”。判断某个选项时，要分别核对时间范围和对象范围，不能只看都出现了 `unchanged` 或相关词。

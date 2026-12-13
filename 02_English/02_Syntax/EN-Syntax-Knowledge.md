@@ -22,7 +22,7 @@ aliases: [英语语法知识主干]
 | 主谓宾 S + V + O | 谁对谁／什么采取动作 | 找到动词后，再确认其对象。 |
 | 主谓双宾 S + V + IO + DO | 给谁什么：间接宾语（indirect object）与直接宾语（direct object） | [[EN-Syntax#例句：给大象选择\|They gave the elephants a series of choices.]] |
 | 主谓宾补 S + V + O + OC | 宾语处于什么状态：宾语补足语（object complement）说明宾语 | [[EN-Syntax#例句：火灾与生态系统\|fires made many ecosystems healthier]] |
-| 主系表 S + V + SC | 主语是什么／怎样：主语补足语（subject complement），课堂称表语 | [[EN-Syntax#例题：缺少系动词\|I am quite grateful ...]] |
+| 主系表 S + V + SC | 主语是什么／怎样：主语补足语（subject complement），课堂称表语 | [[EN-Syntax#缺少系动词\|I am quite grateful ...]] |
 
 五种句型是识别核心成分的入门框架，不是“每句话都只有这些成分”；地点、时间、方式等还可继续扩展。
 
@@ -78,7 +78,7 @@ aliases: [英语语法知识主干]
 | 一般现在 | `She checks her email every morning.` | 她每天早上查邮件。这里说的是习惯，也可以用一般现在描述事实或状态。 |
 | 一般过去 | `She checked her email this morning.` | 她今早查了邮件。这里说的是过去发生的一次动作。 |
 
-手稿用 `did` 代表过去式。`be` 的一般过去用 `was/were`，一般现在用 `am/is/are`。见 [[EN-Syntax#例题：用时间线索定位一般过去]]。
+手稿用 `did` 代表过去式。`be` 的一般过去用 `was/were`，一般现在用 `am/is/are`。见 [[EN-Syntax#用时间线索定位一般过去]]。
 
 ### 同一个动作在哪个时间进行
 
@@ -88,7 +88,7 @@ aliases: [英语语法知识主干]
 | 现在进行 | `I am writing the report now.` | 我现在正在写报告。 |
 | 将来进行 | `I will be writing the report at nine tomorrow.` | 明天九点，我会在写报告。 |
 
-三句都是在某个时间点看正在展开的动作。变化的是 `be` 前后的形式，`writing` 保持不变。见 [[EN-Syntax#例题：船上年轻人的动作描述]]。
+三句都是在某个时间点看正在展开的动作。变化的是 `be` 前后的形式，`writing` 保持不变。见 [[EN-Syntax#船上年轻人的动作描述]]。
 
 ### 找到票后从哪个时间点回看
 
@@ -98,7 +98,7 @@ aliases: [英语语法知识主干]
 | 现在完成 | `I have found the ticket.` | 票已经找到了。从现在看结果。 |
 | 过去完成 | `I had found the ticket before the film started.` | 电影开场前，我就已经找到了票。从过去的开场时间回看。 |
 
-过去完成的参照点可以在同一句，也可以来自时间短语或前后文。`this morning` 能否搭配现在完成，要看它是否仍包含说话当下。见 [[EN-Syntax#例题：今早发现电影票]]。
+过去完成的参照点可以在同一句，也可以来自时间短语或前后文。`this morning` 能否搭配现在完成，要看它是否仍包含说话当下。见 [[EN-Syntax#今早发现电影票]]。
 
 ### 写了多少与写了多久
 
@@ -116,7 +116,7 @@ aliases: [英语语法知识主干]
 | 一般将来 | `The event will take place on Friday.` | 活动将在周五举行。 |
 | 过去将来 | `They said the event would take place on Friday.` | 他们当时说活动将在周五举行。参照点是当时说这句话的时间。 |
 
-`would` 还可以有其他用法，读句子时先看有没有过去视角。课堂追问见 [[EN-Syntax#例题：will 后的 take place]]。
+`would` 还可以有其他用法，读句子时先看有没有过去视角。课堂追问见 [[EN-Syntax#will 后的 take place]]。
 
 ### 到未来某时已经做了什么
 

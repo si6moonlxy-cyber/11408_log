@@ -78,19 +78,19 @@ aliases: [英语短语与搭配]
 
 **结构与含义：** 发生、举行。课堂的 `The activity will take place ...` 表示活动将举行；`will` 后使用原形 `take`，不能写成 `will taken place`。这个搭配在这里不使用被动。
 
-**语境与形式对比：** [[EN-Syntax#例题：will 后的 take place]]，其中也记录了你对 `will be taking place` 的追问。
+**语境与形式对比：** [[EN-Syntax#will 后的 take place]]，其中也记录了你对 `will be taking place` 的追问。
 
 ### enjoy widespread popularity
 
 **结构与含义：** 广受欢迎、享有广泛声誉；`enjoy` 在这里不是“享受某次娱乐”。课件例句的中心主语是单数 `dictionary`，谓语应为 `enjoys`。
 
-**对应例题：** [[EN-Syntax#例题：电子词典的主谓一致]]。短语页记录自然搭配，课件原句与改法在题目中保留。
+**对应例题：** [[EN-Syntax#电子词典的主谓一致]]。短语页记录自然搭配，课件原句与改法在题目中保留。
 
 ### as the saying goes
 
 **结构与含义：** 正如俗话所说。固定表达中的 `saying` 为单数，故用 `goes`；后面的主句独立检查主谓一致。
 
-**课堂表达：** `As the saying goes, actions speak louder than words.`，正如俗话所说，行动胜于言辞。见 [[EN-Syntax#例题：actions 与 saying 的主谓一致]]。
+**课堂表达：** `As the saying goes, actions speak louder than words.`，正如俗话所说，行动胜于言辞。见 [[EN-Syntax#actions 与 saying 的主谓一致]]。
 
 ### for some time 与 for several months
 
