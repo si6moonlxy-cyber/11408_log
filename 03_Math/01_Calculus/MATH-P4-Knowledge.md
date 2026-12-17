@@ -15,7 +15,7 @@ aliases:
 
 # 高数 Part 4｜不定积分知识主干
 
-**解题推演：** [[MATH-P4-Exercises]]；**前章：** [[MATH-P3-Knowledge]]。
+**解题推演：** [[MATH-P4-Exercises]]；**前章：** [[MATH-P3-Knowledge]] · [[MATH-P5-Knowledge|后章 · 定积分]]。
 
 ## 复习总览：从求导反推到原函数
 

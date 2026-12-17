@@ -1,6 +1,6 @@
-# 高数原图清单：第一章函数、极限、连续；第二章导数与微分；第三章微分中值定理与导数应用；第四章不定积分
+# 高数原图清单：第一章函数、极限、连续；第二章导数与微分；第三章微分中值定理与导数应用；第四章不定积分；第五章定积分
 
-本目录存放高数手写笔记与草稿 ZIP，仅用于原始资料回查，不属于 Obsidian 正文笔记。ZIP 的 `partN` 是原始资料上传批次，不等于电子笔记的 P 编号：批次 1、2 对应第一章 P1 双文档；批次 3 对应第二章 P2 双文档；批次 4 对应第三章 P3 双文档；批次 5 对应第四章 P4 双文档。
+本目录存放高数手写笔记与草稿 ZIP，仅用于原始资料回查，不属于 Obsidian 正文笔记。ZIP 的 `partN` 是原始资料上传批次，不等于电子笔记的 P 编号：批次 1、2 对应第一章 P1 双文档；批次 3 对应第二章 P2 双文档；批次 4 对应第三章 P3 双文档；批次 5 对应第四章 P4 双文档；批次 6 对应第五章 P5 双文档。
 
 ## 归档与核对
 
@@ -14,7 +14,10 @@
 - `CCS-part4-draft.zip`：第三章草稿及相邻章节复习，15 张 JPG，原文件名序号 209–223。
 - `CCS-part5.zip`：第四章笔记（首尾附相邻章节过渡），5 张 JPG，原文件名序号 280–284。
 - `CCS-part5-draft.zip`：第四章草稿，9 张 JPG，原文件名序号 271–279。
-- 十份 ZIP 共 91 张图片。第五批两份 ZIP 通过完整性检查，本批 14 张按文件内容哈希检查没有完全重复。前 77 张的核对结果沿用此前登记。
+- `CCS-part6.zip`：4 张 JPG（330–333）。
+- `CCS-part6-draft.zip`：19 张 PNG（151–169）及 11 张 JPG（334–344）。
+- 十二份 ZIP 共 125 张图片。第六批 34 张均可读，内容哈希无重复。
+- 第五批两份 ZIP 通过完整性检查，本批 14 张按文件内容哈希检查没有完全重复。前 77 张的核对结果沿用此前登记。
 - 下表按原文件名序号排列；ZIP 内存放顺序可能不同。归类表示已提取可辨主题，不代表每道涂改题都已核实。
 
 ## 条目清单
@@ -112,8 +115,51 @@
 | CCS-part5.zip | 282 | Weixin Image_20261202172317_282_25.jpg | 第一、第二换元法与分部积分法 → P4 主干 |
 | CCS-part5.zip | 283 | Weixin Image_20261202172317_283_25.jpg | 有理式、三角有理式与简单无理式；不能用初等函数表示的不定积分示例 → P4 主干 |
 | CCS-part5.zip | 284 | Weixin Image_20261202172317_284_25.jpg | 第四章总结 → P4 导航；第五章标题仅作下章过渡 |
+| CCS-part6-draft.zip | 151 | Weixin Image_20261214213043_151_2.png | 分母相同的和式 → P5 推演 |
+| CCS-part6-draft.zip | 152 | Weixin Image_20261214213043_152_2.png | 2012 数二 10 → P5 推演 |
+| CCS-part6-draft.zip | 153 | Weixin Image_20261214213043_153_2.png | 2017 数二 17 → P5 推演 |
+| CCS-part6-draft.zip | 154 | Weixin Image_20261214213043_154_2.png | 2007 数二 3 → P5 推演 |
+| CCS-part6-draft.zip | 155 | Weixin Image_20261215215217_155_2.png | 2011 数二 6 → P5 推演 |
+| CCS-part6-draft.zip | 156 | Weixin Image_20261215215217_156_2.png | 2017 数二 2 → P5 推演 |
+| CCS-part6-draft.zip | 157 | Weixin Image_20261215215217_157_2.png | 1991 卷一 6 → P5 推演 |
+| CCS-part6-draft.zip | 158 | Weixin Image_20261216205542_158_2.png | 1995 卷三 7 → P5 推演 |
+| CCS-part6-draft.zip | 159 | Weixin Image_20261216205542_159_2.png | 四种变限求导 → P5 推演 |
+| CCS-part6-draft.zip | 160 | Weixin Image_20261216205542_160_2.png | 2015 数二 11 → P5 推演 |
+| CCS-part6-draft.zip | 161 | Weixin Image_20261216205542_161_2.png | 1998 数一选择 1、数二填空 4 → P5 推演 |
+| CCS-part6-draft.zip | 162 | Weixin Image_20261217181128_162_2.png | 1993 卷三选择 3 → P5 推演 |
+| CCS-part6-draft.zip | 163 | Weixin Image_20261217181128_163_2.png | 1988 卷三 7 → P5 推演 |
+| CCS-part6-draft.zip | 164 | Weixin Image_20261217181128_164_2.png | 可积性条件对照 → P5 主干 |
+| CCS-part6-draft.zip | 165 | Weixin Image_20261217181128_165_2.png | 2013 数二 3 → P5 推演 |
+| CCS-part6-draft.zip | 166 | Weixin Image_20261217181128_166_2.png | 2017 数二 15 → P5 推演 |
+| CCS-part6-draft.zip | 167 | Weixin Image_20261217181128_167_2.png | 2020 数二 1 等价代换 → P5 推演 |
+| CCS-part6-draft.zip | 168 | Weixin Image_20261217181128_168_2.png | 2020 数二 1 估阶合并 → P5 推演 |
+| CCS-part6-draft.zip | 169 | Weixin Image_20261217181128_169_2.png | 2010 数三 9 → P5 推演 |
+| CCS-part6.zip | 330 | Weixin Image_20261217181340_330_25.jpg | 第四章收尾、第五章定义与可积性 → P5 主干 |
+| CCS-part6.zip | 331 | Weixin Image_20261217181340_331_25.jpg | 定积分计算、对称、降幂与几何法 → P5 主干 |
+| CCS-part6.zip | 332 | Weixin Image_20261217181340_332_25.jpg | 几何意义、比较、中值与变上限 → P5 主干 |
+| CCS-part6.zip | 333 | Weixin Image_20261217181340_333_25.jpg | 原函数和可积性的区分、估阶 → P5 主干 |
+| CCS-part6-draft.zip | 334 | Weixin Image_20261217181344_334_25.jpg | 根式换元、余弦嵌套积分 → P5 推演 |
+| CCS-part6-draft.zip | 335 | Weixin Image_20261217181344_335_25.jpg | 夹逼与黎曼和 → P5 推演 |
+| CCS-part6-draft.zip | 336 | Weixin Image_20261217181344_336_25.jpg | 正弦和式、对数和式 → P5 推演 |
+| CCS-part6-draft.zip | 337 | Weixin Image_20261217181344_337_25.jpg | 多项式除法、半圆与弦线 → P5 推演 |
+| CCS-part6-draft.zip | 338 | Weixin Image_20261217181344_338_25.jpg | 对数比较、折线估计、中值证明 → P5 推演 |
+| CCS-part6-draft.zip | 339 | Weixin Image_20261217181344_339_25.jpg | 倍角与圆面积 → P5 推演 |
+| CCS-part6-draft.zip | 340 | Weixin Image_20261217181344_340_25.jpg | 对称、三角换元、连续分部 → P5 推演 |
+| CCS-part6-draft.zip | 341 | Weixin Image_20261217181344_341_25.jpg | 反正弦分部与嵌套积分 → P5 推演 |
+| CCS-part6-draft.zip | 342 | Weixin Image_20261217181344_342_25.jpg | 变限求导、微分订正 → P5 推演 |
+| CCS-part6-draft.zip | 343 | Weixin Image_20261217181344_343_25.jpg | 分段红笔订正、根式极限、参数式按极限是否为零分类 → P5 推演 |
+| CCS-part6-draft.zip | 344 | Weixin Image_20261217181344_344_25.jpg | 无穷小估阶红笔订正 → P5 推演 |
 
-正文归纳：第一章 [[MATH-P1-Knowledge]]、[[MATH-P1-Exercises]]；第二章 [[MATH-P2-Knowledge]]、[[MATH-P2-Exercises]]；第三章 [[MATH-P3-Knowledge]]、[[MATH-P3-Exercises]]；第四章 [[MATH-P4-Knowledge]]、[[MATH-P4-Exercises]]。同章后续批次续写对应双文档。DeepSeek 对话只作题设和自述核对，不保存原始对话或附件到本目录。
+正文归纳：第一章 [[MATH-P1-Knowledge]]、[[MATH-P1-Exercises]]；第二章 [[MATH-P2-Knowledge]]、[[MATH-P2-Exercises]]；第三章 [[MATH-P3-Knowledge]]、[[MATH-P3-Exercises]]；第四章 [[MATH-P4-Knowledge]]、[[MATH-P4-Exercises]]；第五章 [[MATH-P5-Knowledge]]、[[MATH-P5-Exercises]]。同章后续批次续写对应双文档。DeepSeek 对话只作题设和自述核对，不保存原始对话或附件到本目录。
 
 第二章草稿核对使用的 [DeepSeek 分享对话](https://chat.deepseek.com/share/vjjt4k5pb5e5p0pypl)。
 第三章草稿核对使用的 [DeepSeek 分享对话](https://chat.deepseek.com/share/se0z8p2q1fez5gawkw)。
+
+## 第五章真题回查
+
+[历年卷别对照及真题汇编](https://lvjr.bitbucket.io/kysx.html)中的 1987–1996 年试卷三对应现行数二。旧卷按大题和小题分别记录。以下为汇编 PDF 页码。
+
+- [数一汇编](https://lvjr.bitbucket.io/course/kysx/Math1Solution.pdf) 1991 卷一、卷二第六题见 34、39 页，1998 选择第 1 题见 107 页，2007 半圆题见 200–201 页，2011 对数比较见 240 页，2017 和式见 294 页。半圆方向按课堂图形与解答中的面积符号判读。
+- [数二汇编](https://lvjr.bitbucket.io/course/kysx/Math2Solution.pdf) 1988 七、1993 二（3）、1995 七、1998 一（4）依次见 6、21、30、40 页。2007、2011、2012、2013、2015 年题依次见 101、127、132、135、146 页。2017 年选择与两道解答见 157、160 页。
+- [数三汇编](https://lvjr.bitbucket.io/course/kysx/Math3Solution.pdf) 2007、2010、2011、2015、2017 年对应题见 248、266、270、289、297 页。
+- 2020 年第 1 题见[数学（二）](https://images.eduego.com/Uploads/file/20231226/e2e44b3accc5cdd49dd39739e01c45ba.pdf#page=2)和[数学（一）](https://kernel-cdn.niconi.org/2023-02-11/1676109498-853434-2020.pdf#page=1)。

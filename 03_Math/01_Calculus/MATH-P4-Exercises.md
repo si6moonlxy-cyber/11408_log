@@ -16,7 +16,7 @@ aliases:
 
 # 高数 Part 4｜不定积分解题推演
 
-**定义与结论：** [[MATH-P4-Knowledge]]；**前章：** [[MATH-P3-Exercises]]。
+**定义与结论：** [[MATH-P4-Knowledge]]；**前章：** [[MATH-P3-Exercises]] · [[MATH-P5-Exercises|后章 · 定积分]]。
 
 ## 1. 凑微分：内层函数与系数
 
