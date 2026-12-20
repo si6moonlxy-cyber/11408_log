@@ -2,7 +2,7 @@
 type: note
 subject: 英语（二）
 course: 22408
-source: 用户提供的英语整理草案；词典与词源资料核对
+source: 个人手稿与 DeepSeek 词义追问；用户提供的英语整理草案；词典与词源资料核对
 status: active
 tags:
   - 英语
@@ -46,6 +46,17 @@ aliases:
 | `pillar` n. | 柱子；引申为支柱、重要支持。 | `pillars of stability` 在生成句中是比喻，见 [[EN-Vocabulary-Phrases#texture of 与 pillars of]]。 |
 | `significant` adj. | 重要的、显著的。 | 本次手稿只记录义项，没有完整例句，不据此扩充特定语境。 |
 | `repercussion` n. | 某事产生的间接影响，常指不利后果；常见复数 `repercussions`。 | 手稿记为“负面影响”，保留其常见倾向，不把所有“影响”都等同于它。 |
+
+## 读写素养与变化信号
+
+`literacy` 来自手稿，其余三个词来自 [本轮词义追问](https://chat.deepseek.com/share/ah93iwx0dhq80ksgqb)。下表用搭配区分词义。
+
+| 词与词性 | 核心义 | 放回搭配 |
+|---|---|---|
+| [literacy](https://dictionary.cambridge.org/dictionary/english/literacy) n. | 读写能力，特定领域的素养 | `adult literacy` 成人读写能力，`digital literacy` 数字素养 |
+| [herald](https://dictionary.cambridge.org/dictionary/english/herald) v. / n. | 预示、宣告；预兆、传令官 | `herald a new era` 预示新时代来临，重点在信号 |
+| [entail](https://dictionary.cambridge.org/dictionary/english/entail) v. | 必然涉及、需要 | `entail extra costs` 必然带来额外开支，关系比“预示”更强 |
+| [accent](https://dictionary.cambridge.org/dictionary/english/accent) n. / v. | 口音、重音、侧重点；强调 | `a strong accent` 浓重口音，`put the accent on quality` 强调质量 |
 
 ## 核对来源
 

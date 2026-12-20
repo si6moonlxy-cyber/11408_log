@@ -41,6 +41,8 @@ tags: [英语, 句法]
 
 ## 非谓语与分词补充（Non-finite Forms and Participial Supplements）
 
+[[EN-Syntax#裁员之后是谁使岗位变得多余|复练 rendering]] 时先问“谁使岗位变得多余”，再用整件事和最近的名词分别试读。
+
 `-ing` 不是“结果状语”的固定标记。先检查它依附名词还是补充整个事件，再结合语义判断关系。`threatening to shatter ... and shear off ...` 在既有练习中补充威胁，`ultimately instilling ...` 继续说明影响；两者不各自构成独立主句。`threaten to` 要保留风险、尚未实现的意味，不能直接译成已经摧毁。
 
 `ultimately / fundamentally / therefore` 都是副词；其中 `therefore` 可表达逻辑结果，不能因此把它们统称为从属连词。
@@ -72,3 +74,24 @@ tags: [英语, 句法]
 `This morning` 是时间线索，不是“必用一般过去”的口令：把发现当作过去事件叙述时用 `found`；上午仍在继续、从现在看此前的发现时，`have found` 也可以成立。见 [[EN-Syntax#今早发现电影票]] 中你的追问。`It is ... since ...` 与 `It has been ... since ...` 均可成立，不能把所有出现 `since` 的主句都强制改成完成时，见 [[EN-Syntax#久未见面的 since 结构]]。
 
 [[EN-Syntax-Knowledge#时态总表|回到时态总表]]
+
+## 被动句的三种译法
+
+先认出 [[EN-Syntax-Knowledge#被动语态（Passive Voice）|被动谓语]]，再考虑中文读者最需要知道谁做了什么。
+
+| 译法 | 怎么选 | 对照 |
+|---|---|---|
+| 换为主动表达 | 有 `by + 施事者` 可以让施事者作主语。没有时，按语境补泛指的人，或直接省主语 | [[EN-Syntax#通过什么机构才能参与\|人们只有……才能参与]]、[[EN-Syntax#为遏制趋势做了什么\|已经作出尝试]] |
+| 保留原主语，去掉“被” | 事物作主语，中文直接说用途就很自然 | [[EN-Syntax#用人工智能识别生活方式\|AI 也可用来……]] |
+| 换一个更具体的词 | 按动作性质选“得到、受到、遭受、由……负责”等 | 补充示例 `The proposal was welcomed.` 提案受到欢迎。 |
+
+## 修饰关系与比较形式的检查
+
+先遮住有疑问的词，找它要说明的对象，再决定词形。[[EN-Syntax-Knowledge#形容词与副词（Adjectives and Adverbs）|修饰关系总表]] · [[EN-Syntax-Knowledge#同级、比较级与最高级（Comparisons）|比较结构总表]]
+
+| 问自己 | 课堂对照 |
+|---|---|
+| 说明性质还是程度 | [[EN-Syntax#哪些因素值得仔细考虑\|careful consideration]] 修饰名词，[[EN-Syntax#适合初学者的程度\|highly suitable]] 修饰形容词 |
+| 加 `-ly` 会不会换义 | [[EN-Syntax#努力工作还是几乎没工作\|work hard 与 hardly work]] |
+| 已经有比较形式了吗 | [[EN-Syntax#强大得多怎么说\|much stronger]] 中 `much` 表示差距 |
+| 正在比较哪一组东西 | [[EN-Syntax#集体活动的占比与关注程度\|the lowest of all]] 比各项占比，`more attention` 比关注程度 |

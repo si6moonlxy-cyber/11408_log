@@ -2,7 +2,7 @@
 type: note
 subject: 英语（二）
 course: 22408
-source: 个人手稿；既有 DeepSeek 练习与逐句复盘
+source: 课堂截图；个人手稿；既有 DeepSeek 练习与逐句复盘
 status: active
 tags: [英语, 词汇, 短语]
 aliases: [英语短语与搭配]
@@ -103,3 +103,25 @@ aliases: [英语短语与搭配]
 **结构与含义：** `in the near future` 指“不久的将来”；`by and large` 指“大体上、总的来说”，不按 `by`、`large` 的字面逐词翻译。
 
 **课堂阅读片段：** 问题问 `in the near future`，原文可辨部分有 `Gordon says that by and large, ...`。前者定位时间范围，后者限定判断的概括程度；仅记录完整可辨短语，不补写截图裁掉的引文。参照 [[EN-Reading-Foundation#过去至今与未来的时间范围]]。
+
+## 关注、变化与观点
+
+### pay attention to
+
+`pay attention to + 名词或动名词` 表“注意、关注”，`pay more attention to` 表“更加关注”。[attention](https://dictionary.cambridge.org/dictionary/english/attention) 在这个意义下不可数。复数 `attentions` 可另指殷勤举动。[[EN-Syntax#集体活动的占比与关注程度|回看你问的 attentions]]
+
+### just the other way around
+
+手稿短语，意为“正好相反”。回读时找前文哪两者的顺序或关系颠倒了。
+
+### increasingly 与 more and more
+
+都可表示“越来越”。补充对照 `increasingly important / more and more important` 都指越来越重要。`more and more people` 指人数增加，不能直接换成 `increasingly people`。
+
+### from my perspective
+
+“在我看来”，标出判断的立场，作用于后面整个陈述。[[EN-Syntax#哪些因素值得仔细考虑|课件原句]]
+
+### play a major role in 与 curb a tendency
+
+`play a major role in doing something` 表“在做某事中起主要作用”，见 [[EN-Reading-Foundation#钉子降价的主要原因|降价题干]]。`curb a tendency` 表“遏制某种趋势”，见 [[EN-Syntax#为遏制趋势做了什么|尝试与目的]]。

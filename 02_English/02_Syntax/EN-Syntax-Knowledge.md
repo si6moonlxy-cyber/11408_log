@@ -51,7 +51,7 @@ aliases: [英语语法知识主干]
 
 ## 谓语的五态
 
-手写笔记把谓语的变化分为**时态、语态、情态、否定、强调**。找主干时，把共同构成谓语的词读全，再判断它们表达了什么。本节先复习已学的时态，接着把找主干的方法用到长句上。
+手写笔记把谓语的变化分为**时态、语态、情态、否定、强调**。找主干时，把共同构成谓语的词读全，再判断它们表达了什么。[[#时态总表|时态]] · [[#情态动词（Modal Verbs）|情态]] · [[#被动语态（Passive Voice）|语态]] · [[#否定与强调（Negation and Emphasis）|否定与强调]] · [[#长难句先找完整谓语|拆句]] · [[#简单句的扩展（Expanding Simple Sentences）|简单句扩展]]
 
 ## 时态总表
 
@@ -127,6 +127,102 @@ aliases: [英语语法知识主干]
 
 `at nine` 是看动作是否在进行的时点。`by nine` 在本例中是预计完成的截止点，也可以用将来完成表达截至未来某时已经持续了多久。
 
+## 情态动词（Modal Verbs）
+
+先问说话人是在提要求、谈能力，还是在猜一件事。情态动词（modal verb）后接动词原形，主语换成第三人称单数也不加 `s`。
+
+| 形式 | 表态度、能力或要求 | 表推测时怎么读 |
+|---|---|---|
+| must | 必须，`must not` 表禁止 | 有强依据，想必、一定 |
+| can / could | 能、可以 | `could` 表可能，`can’t / couldn’t` 可表不可能 |
+| may / might | `may` 可表许可 | 可能、也许 |
+| will / would | 将要、愿意，`would` 也可表委婉 | 结合上下文读出预期 |
+| shall / should | `Shall we …?` 征求意见，`should` 表应该 | `should` 也可表按理会如此 |
+
+手稿把 `can / could`、`will / would`、`shall / should`、`may / might` 成对列出。遇到后一种形式，先看是否在回述过去，也可能只是语气更委婉或不确定。`must` 没有对应的过去式，过去的义务常用 `had to`。
+
+### 他可能在做，还是可能已经做了
+
+补充示例。先读 `may` 的把握程度，再看后面的动作处在哪个阶段。
+
+| 形式 | 例句 | 译法 |
+|---|---|---|
+| 情态 + do | He may write the report. | 他可能会写这份报告。 |
+| 情态 + be doing | He may be writing the report. | 他可能正在写报告。 |
+| 情态 + have done | He may have written the report. | 他可能已经写了报告。 |
+
+推测强弱不换算成百分比。把第一句改成 `He must write the report.` 常读作“他必须写报告”，改成 `He must have written the report.` 才是在推断他已经写了。
+
+手稿里的相近表达也可按意思记。`have to do` 不得不做，`be able to do` 能做，`be supposed to do / ought to do` 应该做，`had better do` 最好做，`used to do` 过去常做。注意 `had better` 后直接接原形。
+
+## 被动语态（Passive Voice）
+
+被动语态（passive voice）让动作的承受者作主语。先找过去分词（past participle），确认发生了什么，再向左看时间和主语单复数。需要点明谁做时，用 `by + 施事者`。
+
+| 看哪个时间 | 一般被动 | 正在进行的被动 | 已经发生的被动 |
+|---|---|---|---|
+| 过去 | was/were done | was/were being done | had been done |
+| 现在 | am/is/are done | am/is/are being done | have/has been done |
+| 从现在看将来 | will be done | — | — |
+| 从过去看将来 | would be done | — | — |
+
+表中只列课件出现的八种组合。横着看，末尾的 `done` 一直保留，`being` 提示正在进行，`been` 前有完成助动词。竖着看，时间变化体现在前面的助动词上。[[EN-Syntax#投资需求的八种形式|对照课件原句]] · [[#时态总表|回看主动形式]]
+
+情态和被动叠加时，用 `情态动词 + be + 过去分词`。在 `can also be used to identify` 里，`can also be used` 整体读作“也可以用来”，`to identify` 才说用途。[[EN-Syntax#用人工智能识别生活方式|看原句]] · [[EN-Syntax-Topics#被动句的三种译法|比较三种译法]]
+
+## 否定与强调（Negation and Emphasis）
+
+否定（negation）和强调（emphasis）都要先看谓语里有没有助动词。下面用补充示例比较同一个动作。
+
+| 陈述 | 否定 | 强调“确实” |
+|---|---|---|
+| I agree. | I do not agree. | I do agree. |
+| She agrees. | She does not agree. | She does agree. |
+| They agreed. | They did not agree. | They did agree. |
+
+一般现在或一般过去的实义动词借 `do / does / did` 后，时态和人称由助动词承担，后面都用 `agree`。已有助动词、情态动词或系动词 `be` 时，否定直接放在第一个这类动词之后，如 `has not changed`、`must not fall into`、`is not ready`。一般疑问句把情态动词提到主语前，如 `Can she come?`
+
+## 长难句先找完整谓语
+
+1. **圈整组。** `should have been done` 合起来说一件事。遇到 `not、only、also` 也要保留它们限定的意思。
+2. **配主语。** 从每组谓语回找“谁做、谁承受、谁处于这种状态”，再看后面的宾语或补语。[[EN-Syntax#句 6：多余法规与内部冲突|试着找出 may spur 的主语]]。
+3. **分清几件事。** 用谓语组定位分句，再看连接词和并列关系。一个主语可以带并列谓语，非谓语也可以补充结果。[[EN-Syntax#裁员之后是谁使岗位变得多余|试着判断 rendering 的作用]]。
+
+## 简单句的扩展（Expanding Simple Sentences）
+
+### 名词前面加了什么
+
+| 想补充的信息 | 手稿例子 | 怎么读 |
+|---|---|---|
+| 哪一个 | a / an / the | 冠词（article）区分泛指一个与特指 |
+| 有多少 | one / two、a dozen、a pair of | 数量或计量单位。三分之一用 `one third of`，三分之二用 `two thirds of` |
+| 谁的 | her / my / Lily’s | 所属关系 |
+| 哪一类 | a woman teacher | 中心词是 `teacher`，`woman` 是修饰它的名词 |
+
+前三类可帮助限定名词的指称或数量。最后一行单独认作名词修饰语。[[EN-Syntax-Topics#长名词词组与主语中心（Noun Phrase Heads）|长主语怎样找中心词]]
+
+### 形容词与副词（Adjectives and Adverbs）
+
+手稿例句 **The angry boy shouted angrily.** 那个生气的男孩愤怒地喊了起来。先读 `The boy shouted`，再问“什么样的男孩”和“怎样喊”。
+
+| 修饰或说明谁 | 形式与例子 | 读法 |
+|---|---|---|
+| 名词或主语 | 形容词（adjective）`a pretty girl / You are beautiful.` | 前者作定语，后者经 `are` 说明主语 |
+| 动作 | 副词（adverb）`shouted angrily`，`sharply dispute`（激烈反驳） | [[EN-Syntax#人工智能的进展改变了什么\|动作有多快]] |
+| 整句 | `Similarly, …` | [[EN-Syntax#笑与情绪的关系\|与前文相似]] |
+| 形容词 | `not entirely separate` | [[EN-Syntax#游客群体分开到什么程度\|限定分开的程度]] |
+| 另一个副词 | `They are so closely tied.` | 两者联系如此紧密。`so → closely → tied`，逐层读 |
+
+### 同级、比较级与最高级（Comparisons）
+
+| 问题 | 结构 | 例子与译法 |
+|---|---|---|
+| 一样吗 | `as + 形容词或副词原形 + as + 对象` | `as tall as Lily` 和莉莉一样高。[[EN-Syntax#现在与过去的生育能力\|比较哪两个时期]] |
+| 哪个更突出 | 比较级（comparative）可接 `than + 对象` | `much stronger` 强大得多。[[EN-Syntax#强大得多怎么说\|为什么用 much]] |
+| 在什么范围最突出 | 最高级（superlative）常配 `in / of` 引出的范围 | `the lowest of all` 所有项目中最低。[[EN-Syntax#集体活动的占比与关注程度\|找出比较范围]] |
+
+[[EN-Syntax-Topics#修饰关系与比较形式的检查|写作改错对照]] · [[EN-Reading-Foundation#题干里不能漏掉的限定词|阅读题干中的限定范围]]
+
 ## 核对依据
 
 - 句型与宾语：[Cambridge：Verb patterns](https://dictionary.cambridge.org/grammar/british-grammar/transitive-verbs)、[Objects](https://dictionary.cambridge.org/grammar/british-grammar/objects)。
@@ -134,3 +230,4 @@ aliases: [英语语法知识主干]
 - 完成形式的对比：[Present perfect simple or present perfect continuous?](https://dictionary.cambridge.org/grammar/british-grammar/present-perfect-continuous)；`since` 的结构边界：[Since](https://dictionary.cambridge.org/grammar/british-grammar/since)。
 - `this morning` 的开放／结束时间范围：[Cambridge：Past simple and present perfect](https://assets.cambridge.org/97811076/99892/excerpt/9781107699892_excerpt.pdf)；过去参照点：[British Council：Past perfect](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/past-perfect?page=2)；将来进行形式：[Cambridge：Future continuous](https://dictionary.cambridge.org/grammar/british-grammar/future-continuous/)。
 - 既有案例的具体核对链接留在 [[EN-Syntax]] 对应题目后，便于从规则回查例句。
+- Cambridge 语法核对：[情态形式](https://dictionary.cambridge.org/grammar/british-grammar/modality-forms)、[被动形式](https://dictionary.cambridge.org/grammar/british-grammar/passive-forms)、[do](https://dictionary.cambridge.org/grammar/british-grammar/do)、[副词作用](https://dictionary.cambridge.org/grammar/british-grammar/adverbs-functions)、[比较结构](https://dictionary.cambridge.org/grammar/british-grammar/comparison-adjectives-bigger-biggest-more-interesting)。

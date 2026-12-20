@@ -222,6 +222,141 @@ DeepSeek 把 `this morning` 一律说成已结束的过去时间、断言与 `ha
 
 **回到知识点：** [[EN-Syntax-Knowledge#找到票后从哪个时间点回看]]。
 
+## 从完整谓语读出动作和结果
+
+### 投资需求的八种形式
+
+课件把主语固定为 **More investment**（更多投资）。把它与下表任一格连读，就是原句。`investment` 在这里指投入的资金，按不可数名词处理。
+
+| 时间 | 陈述需求 | 突出当时正在发生 | 回看此前的需求 |
+|---|---|---|---|
+| 过去 | was needed. 当时需要 | was being needed. 当时正需要 | had been needed. 在那之前就已需要 |
+| 现在 | is needed. 现在需要 | is being needed. 眼下正需要 | has been needed. 到现在为止已有这种需要 |
+| 将来 | will be needed. 将会需要 | — | — |
+| 过去看将来 | would be needed. 当时预计会需要 | — | — |
+
+**你的追问**　[对话](https://chat.deepseek.com/share/ah93iwx0dhq80ksgqb)中问表格是否正确。原图最后两项确实写的是 `had been needed` 和 `has been needed`，完成被动的构成正确。表示需求状态时通常直接说 `More investment is needed.` 课件的进行式用来辨形。补充示例 `The bridge is being repaired.`（这座桥正在维修）更容易看出动作正在进行。
+
+[[EN-Syntax-Knowledge#被动语态（Passive Voice）|回到八种形式]]
+
+### 通过什么机构才能参与
+
+> … engagement in the subject can only be done through institutions such as a university.
+
+课件例 90（标注 2025，Reading Comprehension Part C）。**译**　……人们只有通过大学之类的机构才能参与其中。
+
+主语中心是 `engagement`，`in the subject` 说明参与的内容。`can only be done` 是整组谓语，`only` 限定途径，`such as a university` 给机构举例。译文补出泛指的“人们”。[[EN-Syntax-Topics#被动句的三种译法|补出动作发出者]]
+
+### 为遏制趋势做了什么
+
+> Attempts have been made to curb this tendency…
+
+课件例 91（标注 2019，Reading Comprehension Part C）。**译**　为遏制这一趋势，已经作出了一些尝试……
+
+`Attempts have been made` 是主干。`have` 配复数主语，`been made` 表被动。`to curb this tendency` 交代目的，可以前置。原文没说谁在尝试，也没说已经成功。[[EN-Syntax-Topics#被动句的三种译法|省去动作发出者]]
+
+### 用人工智能识别生活方式
+
+> AI can also be used to identify the lifestyle choices of customers…
+
+课件例 92（标注 2023，Reading Comprehension Part C）。**译**　人工智能也可用来识别顾客在生活方式上的选择……
+
+`AI can also be used` 是主干。`can` 后保留原形 `be`，`to identify` 说明用途，`of customers` 指明是谁的选择。[[EN-Syntax-Knowledge#被动语态（Passive Voice）|情态与被动]] · [[EN-Syntax-Topics#被动句的三种译法|省去“被”字]]
+
+### 裁员之后是谁使岗位变得多余
+
+[DeepSeek 生成的复练句](https://chat.deepseek.com/share/ah93iwx0dhq80ksgqb)，由 [[#句 1：进口配额与裁员|原练习]] 简化而来。
+
+> Although the multinational corporation recognized the immense prestige of its local partner, the strict legal jurisdiction forced the company to cut jobs, rendering many administrative roles redundant.
+
+**译**　尽管这家跨国公司承认当地合作伙伴享有很高的声望，严格的法律管辖仍迫使该公司裁员，结果许多行政岗位变得多余。
+
+**你的判断**　“rendering 修饰 job”。先圈出 `Although … recognized …` 和主句 `the strict legal jurisdiction forced the company to cut jobs`。两个限定动词是 `recognized` 和 `forced`，`to cut jobs` 说明公司被迫做什么。
+
+**回读**　试把 `rendering` 换成 `and this rendered`，问“这”指什么。按本句语意，导致后果的是前述事件。`many administrative roles` 是 `rendering` 的宾语，`redundant` 说明这些岗位变成什么状态。单凭逗号或最近的 `jobs` 都定不了修饰关系。原句因果略显生硬，只用来练结构。
+
+[[EN-Syntax-Knowledge#长难句先找完整谓语|回到拆句步骤]] · [[EN-Syntax-Topics#非谓语与分词补充（Non-finite Forms and Participial Supplements）|分词依附对象]]
+
+## 读出修饰对象和比较范围
+
+### 人工智能的进展改变了什么
+
+> Advances in artificial intelligence (AI) are rapidly changing every aspect of human life.
+
+课件例 115（标注 2026，Use of English）。**译**　人工智能的进展正在迅速改变人类生活的方方面面。
+
+`Advances are changing every aspect` 是主干。`in artificial intelligence` 限定进展的领域，复数 `Advances` 决定用 `are`。`rapidly` 插在 `are changing` 中间，说明变化速度。[[EN-Syntax-Knowledge#形容词与副词（Adjectives and Adverbs）|副词修饰动作]]
+
+### 笑与情绪的关系
+
+> Similarly, the physical act of laughter could improve mood.
+
+课件例 117（标注 2011，Use of English）。**译**　同样，笑这个身体动作也可能改善情绪。
+
+`The act could improve mood` 是主干。`physical` 和 `of laughter` 说明何种动作。`Similarly` 把整句与上文作类比，`could` 保留可能性。[[EN-Syntax-Knowledge#形容词与副词（Adjectives and Adverbs）|副词修饰整句]]
+
+### 游客群体分开到什么程度
+
+> The tourist streams are not entirely separate.
+
+课件例 120（标注 2006，Reading Comprehension Part A Text 2）。**译**　这些游客群体并非完全分开。
+
+`The tourist streams` 是主语，`are` 连接表语 `separate`。`entirely` 限定分开的程度，`not entirely` 允许有交集，不能译成“完全没有区别”。[[EN-Syntax-Knowledge#形容词与副词（Adjectives and Adverbs）|副词修饰形容词]]
+
+### 现在与过去的生育能力
+
+> Few people are as fertile as in the past.
+
+课件例 122（标注 2000，Reading Comprehension Passage 2）。**译**　如今很少有人能像过去那样有生育能力。
+
+`Few people` 是主语，`are` 后接表语 `fertile`。两个 `as` 之间放比较的性质，`in the past` 提供时间参照。`few` 限定达到该程度的人数。[[EN-Syntax-Knowledge#同级、比较级与最高级（Comparisons）|同级比较]]
+
+## 课堂改错中的词性与比较
+
+### 适合初学者的程度
+
+课件原句　It is high suitable for beginners like you.
+
+订正　It is **highly** suitable for beginners like you.（它很适合像你这样的初学者。）
+
+主干 `It is suitable`。要说明“多适合”，用副词 `highly` 修饰 `suitable`。`like you` 举例说明哪类初学者。[[EN-Syntax-Topics#修饰关系与比较形式的检查|检查修饰对象]]
+
+### 哪些因素值得仔细考虑
+
+课件原句　From my perspective, the following factors deserve carefully consideration.
+
+订正　From my perspective, the following factors deserve **careful** consideration.（在我看来，以下因素值得仔细考虑。）
+
+`The following factors deserve consideration` 是主干。`consideration` 是名词，前面用形容词。补充对照 `consider carefully` 中修饰动词才用副词。[[EN-Syntax-Topics#修饰关系与比较形式的检查|检查修饰对象]]
+
+### 努力工作还是几乎没工作
+
+课件原句　As is vividly depicted in the cartoon, there is a beautiful girl working hardly while the other lazy girl is sleeping.
+
+订正　As is vividly depicted in the cartoon, there is a beautiful girl working **hard** while the other lazy girl is sleeping.（正如漫画生动描绘的那样，一个漂亮女孩在努力工作，另一个懒惰的女孩却在睡觉。）
+
+`There is a beautiful girl` 引出人物，`working hard` 说明她在做什么，`while` 引出对照。`hard` 本身就能作副词。补充对照 `She is hardly working.` 表示“她几乎没在工作”。[[EN-Syntax-Topics#修饰关系与比较形式的检查|回看辨析]] · [Cambridge：hard](https://dictionary.cambridge.org/grammar/british-grammar/hard)
+
+### 强大得多怎么说
+
+课件原句　Our country is getting more stronger.
+
+订正　Our country is getting **much stronger**.（我们的国家正变得强大得多。）
+
+`Our country is getting stronger` 已表达“变得更强”。`stronger` 自带比较意义，`much` 只说明差距大。[[EN-Syntax-Knowledge#同级、比较级与最高级（Comparisons）|比较级]]
+
+### 集体活动的占比与关注程度
+
+课件原句　The proportion of group activity is lowest of all, and it reveals that many people pay more attention to their own life.
+
+课件订正　The proportion of group activity is **the lowest** of all, and it reveals that many people pay more **attention** to their own life.
+
+**译**　集体活动的占比在所有项目中最低，这表明许多人更关注自己的生活。
+
+`The proportion … is the lowest` 先报告占比，`of all` 给出比较范围。`and it reveals that …` 再引出作者的解读。这里沿用课件的 `the lowest of all`。补充边界见 [Cambridge 比较结构](https://dictionary.cambridge.org/grammar/british-grammar/comparison-adjectives-bigger-biggest-more-interesting)，非正式语境中系动词后没有名词时也可省去 `the`。
+
+**你的追问**　“应该是 attentions 吗？”这里 `many` 修饰可数的 `people`，`more` 修饰表示关注程度的 `attention`。问的是“多关注多少”，所以用 `pay more attention to`。原句这个词就写对了。[[EN-Vocabulary-Phrases#pay attention to|搭配和词义边界]] · [[EN-Syntax-Topics#修饰关系与比较形式的检查|检查比较形式]]
+
 ## 词位与动词搭配案例
 
 ### 案例：`downward` 的位置
@@ -422,6 +557,8 @@ DeepSeek 把 `this morning` 一律说成已结束的过去时间、断言与 `ha
 
 ### 句 1：进口配额与裁员
 
+[[#裁员之后是谁使岗位变得多余|复练：rendering 修饰谁？]]
+
 **来源：** [[EN-Syntax#长难句练习：裁员与员工焦虑（2026-11-17 核对）]]
 
 **原句**
@@ -515,6 +652,8 @@ DeepSeek 把 `this morning` 一律说成已结束的过去时间、断言与 `ha
 **回到知识点：** [[EN-Syntax-Topics#非谓语与分词补充（Non-finite Forms and Participial Supplements）]]
 
 ### 句 6：多余法规与内部冲突
+
+[[EN-Syntax-Knowledge#长难句先找完整谓语|先找谓语，再配主语]]
 
 **来源：** [[EN-Syntax#长难句练习：DeepSeek 对话续录（2026-11-12 核对）]]
 

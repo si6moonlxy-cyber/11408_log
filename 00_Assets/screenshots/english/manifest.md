@@ -42,3 +42,32 @@
 | TEST_part2.zip | Snipaste_2026-11-23_23-13-36.png | 军服长度 has not changed；第34题片段与未来时间范围 | EN-Syntax 的完整可辨句；EN-Reading-Foundation 的时间／对象范围比较；短语 |
 
 补充来源：[DeepSeek 对话](https://chat.deepseek.com/share/uha7kjmawu0g4srqnj)，4 轮用户追问（8 条消息），围绕 had found、have found 与 will be taking。问题与核对结论并入对应例题；未保存完整聊天 JSON。对话中的“必须同句另有一般过去式”“this morning 绝不能配现在完成”均已校准，不照搬为规则。阅读截图末段不完整，只整理完整可辨句及局部选项对比，不补整题答案或真题出处。
+
+## 第三批资料
+
+手稿 3 张按 345 → 347 阅读，课堂截图 17 张按 85 → 101 阅读。均为正向。三批共 39 个图像文件，按文件内容核对无完全重复。345 上半页与前批时态内容重叠，沿用原表。课件题号、年份和栏目按画面保留，未核定试卷科目。课堂改错不作个人错题登记。
+
+| ZIP | 内部文件名 | 内容与知识归属 | 本轮整理 |
+|---|---|---|---|
+| NOTE_part3.zip | Weixin Image_20261218160243_345_25.jpg | 完成时态回顾、情态动词与相近表达、反向关系短语 | EN-Syntax-Knowledge、EN-Vocabulary-Phrases |
+| NOTE_part3.zip | Weixin Image_20261218160243_346_25.jpg | 被动、否定、强调、找谓语、名词的限定与分数、literacy | EN-Syntax-Knowledge、EN-Vocabulary |
+| NOTE_part3.zip | Weixin Image_20261218160243_347_25.jpg | 形容词和副词的修饰关系、比较结构、increasingly | EN-Syntax-Knowledge、EN-Vocabulary-Phrases |
+| TEST_part3.zip | Weixin Image_20261209192618_85_1.png | 投资需求的八种形式 | EN-Syntax、EN-Syntax-Knowledge |
+| TEST_part3.zip | Weixin Image_20261209192618_86_1.png | 被动结构与谓语整体 | EN-Syntax-Knowledge |
+| TEST_part3.zip | Weixin Image_20261210152216_87_1.png | 例 90 参与的途径 | EN-Syntax、EN-Syntax-Topics |
+| TEST_part3.zip | Weixin Image_20261210160901_88_1.png | 例 91 遏制趋势 | EN-Syntax、EN-Syntax-Topics |
+| TEST_part3.zip | Weixin Image_20261210161015_89_1.png | 例 92 AI 的用途 | EN-Syntax、EN-Syntax-Topics |
+| TEST_part3.zip | Weixin Image_20261210161448_90_1.png | 三种被动译法 | EN-Syntax-Topics |
+| TEST_part3.zip | Weixin Image_20261218155401_91_1.png | 例 115 rapidly | EN-Syntax、EN-Syntax-Knowledge |
+| TEST_part3.zip | Weixin Image_20261218155401_92_1.png | 例 117 Similarly | EN-Syntax、EN-Syntax-Knowledge |
+| TEST_part3.zip | Weixin Image_20261218155401_93_1.png | 例 120 not entirely | EN-Syntax、EN-Syntax-Knowledge |
+| TEST_part3.zip | Weixin Image_20261218155401_94_1.png | 例 122 as fertile as | EN-Syntax、EN-Syntax-Knowledge |
+| TEST_part3.zip | Weixin Image_20261218155401_95_1.png | 修饰对象与三种比较 | EN-Syntax-Knowledge |
+| TEST_part3.zip | Weixin Image_20261218155401_96_1.png | highly suitable | EN-Syntax、EN-Syntax-Topics |
+| TEST_part3.zip | Weixin Image_20261218155401_97_1.png | careful consideration | EN-Syntax、EN-Syntax-Topics |
+| TEST_part3.zip | Weixin Image_20261218155401_98_1.png | hard 与 hardly | EN-Syntax、EN-Syntax-Topics |
+| TEST_part3.zip | Weixin Image_20261218155401_99_1.png | much stronger | EN-Syntax、EN-Syntax-Topics |
+| TEST_part3.zip | Weixin Image_20261218155403_100_1.png | the lowest 与 attention | EN-Syntax、EN-Syntax-Topics |
+| TEST_part3.zip | Weixin Image_20261218155404_101_1.png | major、original、eventually 三个题干 | EN-Reading-Foundation |
+
+[DeepSeek 对话](https://chat.deepseek.com/share/ah93iwx0dhq80ksgqb) 从上一批 will be taking 追问之后续读。第 85 图末两行为 had been needed、has been needed，按原图校正对话误读。take place 沿用原条目。谓语定位、rendering 复练及 attention 的追问并入对应主题，herald、entail、accent 收入词汇页。第 101 图只记录题干与证据范围。
