@@ -1,6 +1,6 @@
-# 高数原图清单：第一章函数、极限、连续；第二章导数与微分；第三章微分中值定理与导数应用；第四章不定积分；第五章定积分
+# 高数原图清单：第一章函数、极限、连续；第二章导数与微分；第三章微分中值定理与导数应用；第四章不定积分；第五章定积分与反常积分；第六章定积分的应用
 
-本目录存放高数手写笔记与草稿 ZIP，仅用于原始资料回查，不属于 Obsidian 正文笔记。ZIP 的 `partN` 是原始资料上传批次，不等于电子笔记的 P 编号：批次 1、2 对应第一章 P1 双文档；批次 3 对应第二章 P2 双文档；批次 4 对应第三章 P3 双文档；批次 5 对应第四章 P4 双文档；批次 6 对应第五章 P5 双文档。
+本目录存放高数手写笔记与草稿 ZIP，仅用于原始资料回查，不属于 Obsidian 正文笔记。ZIP 的 `partN` 是原始资料上传批次，不等于电子笔记的 P 编号：批次 1、2 对应第一章 P1 双文档；批次 3 对应第二章 P2 双文档；批次 4 对应第三章 P3 双文档；批次 5 对应第四章 P4 双文档；批次 6 对应第五章 P5 双文档。批次 7 续写 P5 反常积分，新增 P6 定积分的应用，极限复习归回 P1。
 
 ## 归档与核对
 
@@ -16,7 +16,9 @@
 - `CCS-part5-draft.zip`：第四章草稿，9 张 JPG，原文件名序号 271–279。
 - `CCS-part6.zip`：4 张 JPG（330–333）。
 - `CCS-part6-draft.zip`：19 张 PNG（151–169）及 11 张 JPG（334–344）。
-- 十二份 ZIP 共 125 张图片。第六批 34 张均可读，内容哈希无重复。
+- `CCS-part7.zip`：4 张 JPG（364–367）。
+- `CCS-part7-draft.zip`：12 张 PNG（171–182）及 5 张 JPG（368–372）。
+- 十四份 ZIP 共 146 张图片。第七批 21 张均可读，批内无完全重复。第六批 34 张均可读，内容哈希无重复。
 - 第五批两份 ZIP 通过完整性检查，本批 14 张按文件内容哈希检查没有完全重复。前 77 张的核对结果沿用此前登记。
 - 下表按原文件名序号排列；ZIP 内存放顺序可能不同。归类表示已提取可辨主题，不代表每道涂改题都已核实。
 
@@ -149,8 +151,29 @@
 | CCS-part6-draft.zip | 342 | Weixin Image_20261217181344_342_25.jpg | 变限求导、微分订正 → P5 推演 |
 | CCS-part6-draft.zip | 343 | Weixin Image_20261217181344_343_25.jpg | 分段红笔订正、根式极限、参数式按极限是否为零分类 → P5 推演 |
 | CCS-part6-draft.zip | 344 | Weixin Image_20261217181344_344_25.jpg | 无穷小估阶红笔订正 → P5 推演 |
+| CCS-part7-draft.zip | 171 | Weixin Image_20261220185714_171_2.png | 同分母比较判别 → P5 |
+| CCS-part7-draft.zip | 172 | Weixin Image_20261220185714_172_2.png | 2015 数二 1 四项判敛 → P5 |
+| CCS-part7-draft.zip | 173 | Weixin Image_20261220185714_173_2.png | 2013 数二 4 参数交集 → P5 |
+| CCS-part7-draft.zip | 174 | Weixin Image_20261220185714_174_2.png | 2016 数二 3 左右极限 → P5 |
+| CCS-part7-draft.zip | 175 | Weixin Image_20261220185714_175_2.png | 2016 数一 1 两端幂次 → P5 |
+| CCS-part7-draft.zip | 176 | Weixin Image_20261221211755_176_2.png | 2000 数二填空 3 根式 → P5 |
+| CCS-part7-draft.zip | 177 | Weixin Image_20261221211755_177_2.png | 2000 卷三填空 2 指数换元，卷四变式见回查 → P5 |
+| CCS-part7-draft.zip | 178 | Weixin Image_20261221211755_178_2.png | 2013 数一 12、数三 11 分部 → P5 |
+| CCS-part7-draft.zip | 179 | Weixin Image_20261226160827_179_2.png | 2013 数二 11 极坐标面积 → P6 |
+| CCS-part7-draft.zip | 180 | Weixin Image_20261226160827_180_2.png | 2015 数二 16 两轴等体积 → P6 |
+| CCS-part7-draft.zip | 181 | Weixin Image_20261226160827_181_2.png | 2012 数二 17 对数曲线、弦和圆锥 → P6 |
+| CCS-part7-draft.zip | 182 | Weixin Image_20261226160827_182_2.png | 2011 数二 11、数一 9 弧长 → P6 |
+| CCS-part7.zip | 364 | Weixin Image_20261226160656_364_25.jpg | 估阶复习、5.7 无穷积分与比较 → P5 |
+| CCS-part7.zip | 365 | Weixin Image_20261226160656_365_25.jpg | 5.8 瑕积分、幂积分及第五章总结 → P5 |
+| CCS-part7.zip | 366 | Weixin Image_20261226160656_366_25.jpg | 面积、体积、弧长与二重积分表达 → P6 |
+| CCS-part7.zip | 367 | Weixin Image_20261226160656_367_25.jpg | 旋转侧面积、物理微元及第六章总结 → P6 |
+| CCS-part7-draft.zip | 368 | Weixin Image_20261226160825_368_25.jpg | 估阶与上批合并、比较判别 → P5，幂指与累次极限 → P1 |
+| CCS-part7-draft.zip | 369 | Weixin Image_20261226160825_369_25.jpg | 两端瑕点红笔订正、参数边界 → P5 |
+| CCS-part7-draft.zip | 370 | Weixin Image_20261226160825_370_25.jpg | 指数左右极限、指数换元及对数分部 → P5 |
+| CCS-part7-draft.zip | 371 | Weixin Image_20261226160825_371_25.jpg | 旋转半径红笔订正、横切面积、极坐标 → P6 |
+| CCS-part7-draft.zip | 372 | Weixin Image_20261226160825_372_25.jpg | 正弦区域两轴旋转、变上限函数弧长 → P6 |
 
-正文归纳：第一章 [[MATH-P1-Knowledge]]、[[MATH-P1-Exercises]]；第二章 [[MATH-P2-Knowledge]]、[[MATH-P2-Exercises]]；第三章 [[MATH-P3-Knowledge]]、[[MATH-P3-Exercises]]；第四章 [[MATH-P4-Knowledge]]、[[MATH-P4-Exercises]]；第五章 [[MATH-P5-Knowledge]]、[[MATH-P5-Exercises]]。同章后续批次续写对应双文档。DeepSeek 对话只作题设和自述核对，不保存原始对话或附件到本目录。
+正文归纳：第一章 [[MATH-P1-Knowledge]]、[[MATH-P1-Exercises]]；第二章 [[MATH-P2-Knowledge]]、[[MATH-P2-Exercises]]；第三章 [[MATH-P3-Knowledge]]、[[MATH-P3-Exercises]]；第四章 [[MATH-P4-Knowledge]]、[[MATH-P4-Exercises]]；第五章 [[MATH-P5-Knowledge]]、[[MATH-P5-Exercises]]；第六章 [[MATH-P6-Knowledge]]、[[MATH-P6-Exercises]]。同章后续批次续写对应双文档。DeepSeek 对话只作题设和自述核对，不保存原始对话或附件到本目录。
 
 第二章草稿核对使用的 [DeepSeek 分享对话](https://chat.deepseek.com/share/vjjt4k5pb5e5p0pypl)。
 第三章草稿核对使用的 [DeepSeek 分享对话](https://chat.deepseek.com/share/se0z8p2q1fez5gawkw)。
@@ -163,3 +186,21 @@
 - [数二汇编](https://lvjr.bitbucket.io/course/kysx/Math2Solution.pdf) 1988 七、1993 二（3）、1995 七、1998 一（4）依次见 6、21、30、40 页。2007、2011、2012、2013、2015 年题依次见 101、127、132、135、146 页。2017 年选择与两道解答见 157、160 页。
 - [数三汇编](https://lvjr.bitbucket.io/course/kysx/Math3Solution.pdf) 2007、2010、2011、2015、2017 年对应题见 248、266、270、289、297 页。
 - 2020 年第 1 题见[数学（二）](https://images.eduego.com/Uploads/file/20231226/e2e44b3accc5cdd49dd39739e01c45ba.pdf#page=2)和[数学（一）](https://kernel-cdn.niconi.org/2023-02-11/1676109498-853434-2020.pdf#page=1)。
+
+## 第七批真题回查
+
+以下页码按上列三份汇编的 PDF 页序。课堂例号仅用于定位讲解。
+
+| 题目 | 主卷与题号 | 汇编页码及同题核对 |
+|---|---|---|
+| 四个无穷积分 | 2015 数二 1 | 数二 145 |
+| 分段参数 | 2013 数二 4 | 数二 136 |
+| 指数左右极限 | 2016 数二 3 | 数二 151 |
+| 两端幂次 | 2016 数一 1 | 数一 281 |
+| 根式换元 | 2000 数二一（3） | 数二 51 |
+| 指数换元 | 2000 卷三一（2） | 数三汇编 154。课件标卷四，164 页卷四第 4 题分母整体多乘 e |
+| 对数分部 | 2013 数一 12 | 数一 259，数三 281 第 11 题 |
+| 极坐标面积 | 2013 数二 11 | 数二 137 |
+| 正弦等体积 | 2015 数二 16 | 数二 147。课件另列数三，数三 289–290 未核到同题，未并列 |
+| 对数曲线与弦 | 2012 数二 17 | 数二 133 |
+| 变上限函数弧长 | 2011 数二 11 | 数二 127，数一 241 第 9 题 |

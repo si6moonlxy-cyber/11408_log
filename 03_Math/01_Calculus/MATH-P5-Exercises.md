@@ -9,14 +9,15 @@ tags:
   - 数学
   - 高数
   - 定积分
+  - 反常积分
   - 解题推演
 aliases:
   - 高数 Part5｜定积分解题推演
 ---
 
-# 高数 Part 5｜定积分（Definite Integral）解题推演
+# 高数 Part 5｜定积分与反常积分（Definite and Improper Integrals）解题推演
 
-[[MATH-P5-Knowledge|知识主干]] · [[MATH-P4-Exercises|前章 · 不定积分]]
+[[MATH-P5-Knowledge|知识主干]] · [[MATH-P4-Exercises|前章 · 不定积分]] · [[MATH-P6-Exercises|后章 · 定积分的应用]]
 
 ## 和式极限与黎曼和（Riemann Sum）
 
@@ -302,3 +303,121 @@ $$
 $$
 
 最后一项分部一次得 $\frac12(\sqrt2+\ln(1+\sqrt2))$，故 $I=(3\sqrt2-\ln(1+\sqrt2))/8$。用 $1\le\sqrt{1+x^2}\le\sqrt2$ 检查，答案在 $1/3$ 与 $\sqrt2/3$ 之间。
+
+## 反常积分（Improper Integral）的敛散性
+
+### 同一分母下的两种衰减速度
+
+判断 $\int_1^\infty\frac{\sqrt x}{1+x^2}\,dx$ 与 $\int_1^\infty\frac{x}{1+x^2}\,dx$ 的敛散性。两者分母都与 $x^2$ 同阶，分子相差的半次幂恰好跨过临界值。
+
+$$
+0\le\frac{\sqrt x}{1+x^2}\le x^{-3/2},\qquad
+\frac{x}{1+x^2}\ge\frac1{2x}\quad(x\ge1).
+$$
+
+前者收敛，后者发散。第二个式子若只写成“小于 $1/x$”，发散的上界给不出结论。直接计算也得到 $\frac12\ln(1+R^2)-\frac12\ln2\to+\infty$。
+
+### 两个端点都使根号为零
+
+判断 $\int_0^1\frac{dx}{\sqrt{x-x^2}}$ 的敛散性。
+
+**我的错误**　把 $1/\sqrt{x(1-x)}$ 写成 $\sqrt x/\sqrt{1-x}$，漏掉了 $0$ 端的无界性。用 $x=1/2$ 回代，原式的高度是 $2$，改写后却是 $1$。
+
+**红笔订正**　在 $1/2$ 处分开。左段用 $x^{-1/2}$ 比较，右段用 $(1-x)^{-1/2}$ 比较。两个比值分别为 $1/\sqrt{1-x}\to1$ 和 $1/\sqrt x\to1$，故两端均收敛。再令 $x=\sin^2t$，积分化为 $2\int_0^{\pi/2}dt=\pi$。参见 [[MATH-P5-Knowledge#5.8 无界函数的反常积分与瑕点（Singularity）]]。
+
+### 2015 年 数学（二） 第 1 题
+
+四个积分的区间都是 $[2,+\infty)$，选出收敛的一项。先看截到 $R$ 的原函数在上端的行为。
+
+| 选项 | 被积函数 | 原函数 | $R\to+\infty$ 时原函数的极限 |
+|---|---|---|---|
+| A | $1/\sqrt x$ | $2\sqrt x$ | $+\infty$ |
+| B | $\ln x/x$ | $(\ln x)^2/2$ | $+\infty$ |
+| C | $1/(x\ln x)$ | $\ln(\ln x)$ | $+\infty$ |
+| D | $x/e^x$ | $-(x+1)e^{-x}$ | $0$ |
+
+选 D，积分值为 $3e^{-2}$。C 虽比 $1/x$ 小，但令 $u=\ln x$ 仍会得到发散的 $\int_{\ln2}^\infty du/u$。
+
+### 2013 年 数学（二） 第 4 题
+
+设
+$$
+f(x)=\begin{cases}
+(x-1)^{1-\alpha},&1<x<e,\\
+1/[x(\ln x)^{\alpha+1}],&x\ge e.
+\end{cases}
+$$
+
+若 $\int_1^\infty f(x)\,dx$ 收敛，求 $\alpha$ 的范围。按定义在 $e$ 分段，左段令 $u=x-1$，右段令 $t=\ln x$。
+
+$$
+\int_0^{e-1}u^{-(\alpha-1)}\,du+\int_1^\infty t^{-(\alpha+1)}\,dt.
+$$
+
+左段要求 $\alpha-1<1$，右段要求 $\alpha+1>1$，交集为 $0<\alpha<2$，选 D。**我的错误**　左段曾保留 $\alpha=2$。代回即得 $\int_0^{e-1}du/u$，对数发散。右端的 $\alpha=0$ 同理排除。见 [[MATH-P5-Knowledge#两类幂积分（p-integrals）的临界值]]。
+
+### 2016 年 数学（一） 第 1 题
+
+若 $\int_0^\infty\frac{dx}{x^a(1+x)^b}$ 收敛，求参数条件。在 $1$ 处分段，分别观察 $1+x$ 的近似。
+
+| 端点 | 被积函数的等价式 | 收敛条件 |
+|---|---|---|
+| $0^+$ | $x^{-a}$，因为 $1+x\to1$ | $a<1$ |
+| $+\infty$ | $x^{-(a+b)}$，因为 $(1+x)/x\to1$ | $a+b>1$ |
+
+选 C。远端的 $x^a$ 依然存在，所以只看 $b$ 会漏掉一个幂次。
+
+### 2016 年 数学（二） 第 3 题
+
+判断 $\int_{-\infty}^0 e^{1/x}x^{-2}\,dx$ 与 $\int_0^\infty e^{1/x}x^{-2}\,dx$ 的敛散性。两边都以 $-e^{1/x}$ 为原函数，但 $0$ 的左右极限不同。
+
+$$
+\begin{array}{c|cccc}
+x&-\infty&0^-&0^+&+\infty\\ \hline
+1/x&0^-&-\infty&+\infty&0^+\\
+-e^{1/x}&-1&0&-\infty&-1
+\end{array}
+$$
+
+左段得 $0-(-1)=1$。右段从 $\varepsilon>0$ 积到 $R$ 得 $e^{1/\varepsilon}-e^{1/R}$，当 $\varepsilon\downarrow0$ 时发散。故选 B。两个无穷远端都给出有限值，区别全在原点。
+
+## 反常积分的计算
+
+### 2000 年 数学（二） 第 3 题
+
+原卷第一大题填空第 3 小题。求 $\int_2^\infty\frac{dx}{(x+7)\sqrt{x-2}}$。两端分别有根式瑕点与无穷上限。令 $t=\sqrt{x-2}$，则 $dx=2t\,dt$，$x+7=t^2+9$。
+
+$$
+2\int_0^\infty\frac{dt}{t^2+9}
+=\frac23\left[\arctan\frac t3\right]_0^\infty=\frac\pi3.
+$$
+
+在有限截段上先换元再取两端极限。直接认出 $dx/\sqrt{x-2}=2\,d\sqrt{x-2}$ 也得到同一式。
+
+### 2000 年 试卷三 第 2 题
+
+原卷第一大题填空第 2 小题。求 $I=\int_1^\infty\frac{dx}{e^x+e^{2-x}}$。
+
+分子分母同乘 $e^x$，正好凑出 $d(e^x)$。令 $u=e^x$，下限也要从 $1$ 变成 $e$。
+
+$$
+I=\int_e^\infty\frac{du}{u^2+e^2}
+=\frac1e\left[\arctan\frac ue\right]_e^\infty
+=\frac1e\left(\frac\pi2-\frac\pi4\right)=\frac{\pi}{4e}.
+$$
+
+**卷别辨析**　课堂标作卷四。卷四第 4 题的分母为 $e^{1+x}+e^{3-x}$，整体多乘了 $e$，相应答案为 $\pi/(4e^2)$。
+
+### 2013 年 数学（一） 第 12 题
+
+数学（三）第 11 题同题。求 $\int_1^\infty\frac{\ln x}{(1+x)^2}\,dx$。沿分部积分的思路，先保留边界项。
+
+$$
+\begin{aligned}
+\int_1^R\frac{\ln x}{(1+x)^2}\,dx
+&=\left[-\frac{\ln x}{1+x}\right]_1^R+\int_1^R\frac{dx}{x(1+x)}\\
+&=-\frac{\ln R}{1+R}+\ln\frac R{1+R}-\ln\frac12\longrightarrow\ln2.
+\end{aligned}
+$$
+
+第一项由对数增长慢于一次幂而趋零。后两项须先把对数差合并，再让 $R$ 趋于无穷，避免分别得到两个发散积分。

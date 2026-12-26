@@ -9,13 +9,14 @@ tags:
   - 数学
   - 高数
   - 定积分
+  - 反常积分
 aliases:
   - 高数 Part5｜定积分知识主干
 ---
 
-# 高数 Part 5｜定积分（Definite Integral）知识主干
+# 高数 Part 5｜定积分与反常积分（Definite and Improper Integrals）知识主干
 
-[[MATH-P5-Exercises|解题推演]] · [[MATH-P4-Knowledge|前章 · 不定积分]]
+[[MATH-P5-Exercises|解题推演]] · [[MATH-P4-Knowledge|前章 · 不定积分]] · [[MATH-P6-Knowledge|后章 · 定积分的应用]]
 
 ## 从求和到求导
 
@@ -111,3 +112,44 @@ $$
 对 $a>0$，配方 $\sqrt{2ax-x^2}=\sqrt{a^2-(x-a)^2}$ 后，圆心从原点移到 $(a,0)$。从 $0$ 积到 $a$ 得四分之一圆面积 $\pi a^2/4$，积到 $2a$ 得半圆面积 $\pi a^2/2$。对照 [[MATH-P5-Exercises#配方后取圆的哪一部分]]。
 
 **华里士公式（Wallis Formula）。** 令 $I_n=\int_0^{\pi/2}\sin^n x\,dx=\int_0^{\pi/2}\cos^n x\,dx$。对整数 $n\ge2$，$I_n=\frac{n-1}{n}I_{n-2}$。偶数次降到 $I_0=\pi/2$，奇数次降到 $I_1=1$。见 [[MATH-P5-Exercises#对称换元消去乘子]]。
+
+## 5.7 无穷区间上的反常积分（Improper Integral）
+
+定积分先固定区间再求和。区间无限延伸时，先截到有限位置 $R$，看累积量能否趋向一个有限值。设 $f$ 在每个有限截段上可积，则
+
+$$
+\int_a^{+\infty}f(x)\,dx=\lim_{R\to+\infty}\int_a^R f(x)\,dx,\qquad
+\int_{-\infty}^b f(x)\,dx=\lim_{L\to-\infty}\int_L^b f(x)\,dx.
+$$
+
+极限存在且有限称为收敛（convergence），否则发散（divergence）。全实轴上的积分要在任一有限点拆开，两端各自收敛才能相加。只检查对称截断会让两端的发散互相抵消。
+
+### 比较判别法（Comparison Test）
+
+只比较出问题的端点附近。若最终有 $0\le f\le g$，则大的收敛能推出小的收敛，小的发散能推出大的发散。反向使用都缺少依据。
+
+当 $f\ge0$、$g>0$，令 $\lambda=\lim f(x)/g(x)$，极限取向所考察的端点。直接比较不方便时可用极限比较判别法（Limit Comparison Test）。
+
+| 比值极限 | 可用的结论 | 理由 |
+|---|---|---|
+| $0<\lambda<\infty$ | 两者同敛散 | $f$ 被 $g$ 的两个正常数倍夹住 |
+| $\lambda=0$ | $\int g$ 收敛则 $\int f$ 收敛 | 最终 $f\le g$ |
+| $\lambda=+\infty$ | $\int g$ 发散则 $\int f$ 发散 | 最终 $f\ge g$ |
+
+例如 [[MATH-P5-Exercises#同一分母下的两种衰减速度]] 中，两项都趋于零，累积结果却不同。
+
+## 5.8 无界函数的反常积分与瑕点（Singularity）
+
+若 $f$ 在有限端点附近无界，该端点叫瑕点。积分时从区间内部逼近。左端有瑕点时取 $\lim_{\varepsilon\downarrow0}\int_{a+\varepsilon}^b f$，右端有瑕点时取 $\lim_{\varepsilon\downarrow0}\int_a^{b-\varepsilon} f$。内部瑕点 $c$ 必须左右分开，分别取 $c^-$ 和 $c^+$。多个瑕点先分段，每段只留一个需要取极限的位置。
+
+### 两类幂积分（p-integrals）的临界值
+
+| 出问题的位置 | 比较模型 | 收敛条件 | 收敛时的值 |
+|---|---|---|---|
+| 无穷远 | $\int_A^\infty x^{-p}\,dx$，$A>0$ | $p>1$ | $A^{1-p}/(p-1)$ |
+| 有限左端 | $\int_a^b(x-a)^{-p}\,dx$ | $p<1$ | $(b-a)^{1-p}/(1-p)$ |
+| 有限右端 | $\int_a^b(b-x)^{-p}\,dx$ | $p<1$ | $(b-a)^{1-p}/(1-p)$ |
+
+令 $u$ 表示到有限瑕点的距离，或无穷端的正自变量。$p\ne1$ 时看 $u^{1-p}$ 在 $0^+$ 或 $+\infty$ 能否趋零，方向恰好相反。$p=1$ 得 $\ln u$，两端都发散。
+
+**两端同时出现时取交集。** [[MATH-P5-Exercises#2013 年 数学（二） 第 4 题]] 先按分段点拆开，[[MATH-P5-Exercises#2016 年 数学（一） 第 1 题]] 则在同一式子中分别找两端的主导项。若出现 $e^{1/x}$，要先区分 $0^-$ 与 $0^+$，见 [[MATH-P5-Exercises#2016 年 数学（二） 第 3 题]]。
