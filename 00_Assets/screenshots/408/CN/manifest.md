@@ -1,4 +1,4 @@
-# 计算机网络原图清单（共 67 张）
+# 计算机网络原图清单（共 106 张）
 
 - `CN-part1.zip` 含 7 张手写原图，文件名序号 299–305。
 - `CN-part1-photo.zip` 含 10 张课程截图，文件名序号 107–116。
@@ -8,6 +8,8 @@
 - Part 2 共 25 张。手写 ZIP 含 6 张，photo ZIP 含 16 张课件截图和 3 张手推。两份 ZIP 通过完整性检查，与前批及本批做精确内容哈希对比，未发现重复。内容续入 CN-P1。
 
 - Part 3 共 25 张。手写笔记 318–323、草稿 324–325、课件 133–149。两份 ZIP 通过完整性检查，三批 67 张按 SHA-256 无重复。物理层归入 CN-P2，324 上半页与 CN-P1 封装推演重合。
+
+- Part 4 共 39 张。photo 包含课件 6–37 和草稿 38，手写包为 39–44。两包完整，四批 106 张按 SHA-256 无重复。38、39 上半页与 P2 部分内容重合，其余按主题归入 CN-P3。
 
 ## 图像索引
 
@@ -80,6 +82,45 @@
 | CN-part3.zip | 323 | Weixin Image_20261213151009_323_25.webp | 中继器、集线器、冲突域与 5-4-3 |
 | CN-part3.zip | 324 | Weixin Image_20261213151009_324_25.webp | P1 封装复盘、30 dB 及反求状态数 |
 | CN-part3.zip | 325 | Weixin Image_20261213151009_325_25.webp | 两组奈氏速率手算 |
+| CN-part4-photo.zip | 6 | Weixin Image_20261222193327_6_94.webp | 链路层五项功能与帧错类型 |
+| CN-part4-photo.zip | 7 | Weixin Image_20261222193327_7_94.webp | 组帧目标及四种方法 |
+| CN-part4-photo.zip | 8 | Weixin Image_20261222193327_8_94.webp | 字符计数与 7 误读为 3 |
+| CN-part4-photo.zip | 9 | Weixin Image_20261222193327_9_94.webp | SOH、EOT 定界 |
+| CN-part4-photo.zip | 10 | Weixin Image_20261222193327_10_94.webp | ESC 自身转义 |
+| CN-part4-photo.zip | 11 | Weixin Image_20261222193327_11_94.webp | 零比特填充两处插零 |
+| CN-part4-photo.zip | 12 | Weixin Image_20261222193327_12_94.webp | 四种组帧方法回顾 |
+| CN-part4-photo.zip | 13 | Weixin Image_20261222204355_13_94.webp | 检错与纠错两条路径 |
+| CN-part4-photo.zip | 14 | Weixin Image_20261222204355_14_94.webp | 海明码 1010 编码与纠错 |
+| CN-part4-photo.zip | 15 | Weixin Image_20261222204355_15_94.webp | 奇偶校验及异或规则 |
+| CN-part4-photo.zip | 16 | Weixin Image_20261222204355_16_94.webp | 两组最高位奇偶校验 |
+| CN-part4-photo.zip | 17 | Weixin Image_20261222204355_17_94.webp | CRC 例 2-5 长除 |
+| CN-part4-photo.zip | 18 | Weixin Image_20261222204355_18_94.webp | 生成多项式、移位及余数 |
+| CN-part4-photo.zip | 19 | Weixin Image_20261222204355_19_94.webp | CRC 构造、检验和能力条件 |
+| CN-part4-photo.zip | 20 | Weixin Image_20261222204355_20_94.webp | 全校验位与单双错区分 |
+| CN-part4-photo.zip | 21 | Weixin Image_20261224172429_21_94.webp | 发送与接收窗口示例 |
+| CN-part4-photo.zip | 22 | Weixin Image_20261226202122_22_94.webp | 帧结构、序号与确认帧 |
+| CN-part4-photo.zip | 23 | Weixin Image_20261226202122_23_94.webp | 停止等待与异常处理 |
+| CN-part4-photo.zip | 24 | Weixin Image_20261226202122_24_94.webp | GBN 累积确认 |
+| CN-part4-photo.zip | 25 | Weixin Image_20261226202122_25_94.webp | GBN 数据帧丢失 |
+| CN-part4-photo.zip | 26 | Weixin Image_20261226202122_26_94.webp | GBN 确认丢失及计时器 |
+| CN-part4-photo.zip | 27 | Weixin Image_20261226202122_27_94.webp | GBN 旧帧误收反例 |
+| CN-part4-photo.zip | 28 | Weixin Image_20261226202122_28_94.webp | GBN 总结与非法帧处理 |
+| CN-part4-photo.zip | 29 | Weixin Image_20261227221109_29_94.webp | SR 第 5 号帧出错 |
+| CN-part4-photo.zip | 30 | Weixin Image_20261227221109_30_94.webp | SR 否认帧与请求重传 |
+| CN-part4-photo.zip | 31 | Weixin Image_20261227221109_31_94.webp | SR 序号重叠反例 |
+| CN-part4-photo.zip | 32 | Weixin Image_20261227221109_32_94.webp | SR 四项机制与窗口约束 |
+| CN-part4-photo.zip | 33 | Weixin Image_20261227223138_33_94.webp | 停止等待忽略确认开销 |
+| CN-part4-photo.zip | 34 | Weixin Image_20261227223138_34_94.webp | 四帧流水利用率 |
+| CN-part4-photo.zip | 35 | Weixin Image_20261227223138_35_94.webp | 2014 年 408 第 36 题 |
+| CN-part4-photo.zip | 36 | Weixin Image_20261227223138_36_94.webp | 2015 年 408 第 35 题 |
+| CN-part4-photo.zip | 37 | Weixin Image_20261227223138_37_94.webp | 利用率总表与 ARQ 术语 |
+| CN-part4-photo.zip | 38 | Weixin Image_20261227223552_38_94.webp | P2 奈氏复盘、CRC 验算和卫星链路手推 |
+| CN-part4.zip | 39 | Weixin Image_20261227223604_39_94.webp | P2 中继器复盘、组帧与字符计数 |
+| CN-part4.zip | 40 | Weixin Image_20261227223607_40_94.webp | 其余组帧方法、奇偶校验 |
+| CN-part4.zip | 41 | Weixin Image_20261227223611_41_94.webp | CRC 构造与海明分组 |
+| CN-part4.zip | 42 | Weixin Image_20261227223623_42_94.webp | 海明纠错、可靠传输与停止等待 |
+| CN-part4.zip | 43 | Weixin Image_20261227223628_43_94.webp | GBN 和 SR 窗口、确认及重传 |
+| CN-part4.zip | 44 | Weixin Image_20261227223629_44_94.webp | 三种利用率及协议术语 |
 
 ## WebP 归档记录
 
@@ -93,3 +134,64 @@
 | CN-part2.zip | 6 | 19557047 | 1671480 | 846368ae0139d275de562dbd9537d66250753d42f6187c0f7408066666c8b45c |
 | CN-part3-photo.zip | 17 | 9592906 | 6706764 | bf765d4dc6fb61b48125362121a10a155bbbe1dec6989959bd91fc6032ff933f |
 | CN-part3.zip | 8 | 27512376 | 1931686 | 0b494617d6ae6f92a69c499f638a9dd786ddce143304becc61d02e8117eb673e |
+
+### WebP 归档 · CN-part4.zip
+
+6 张，18638311 → 1584300 字节，节省 91.5%。
+
+原件 SHA-256 `4e87ca80bc5a1097970e286a74ac18ada6ed5b14316b60c8a609d662d7de622f`
+
+归档 SHA-256 `2aea5b8458978891f3ca50e030abc746a906d6aa91665e4bc4674fa3f692f116`
+
+| 原文件 | ZIP 内文件 | 编码 |
+|---|---|---|
+| `Weixin Image_20261227223604_39_94.jpg` | `Weixin Image_20261227223604_39_94.webp` | Q85 |
+| `Weixin Image_20261227223607_40_94.jpg` | `Weixin Image_20261227223607_40_94.webp` | Q85 |
+| `Weixin Image_20261227223611_41_94.jpg` | `Weixin Image_20261227223611_41_94.webp` | Q85 |
+| `Weixin Image_20261227223623_42_94.jpg` | `Weixin Image_20261227223623_42_94.webp` | Q85 |
+| `Weixin Image_20261227223628_43_94.jpg` | `Weixin Image_20261227223628_43_94.webp` | Q85 |
+| `Weixin Image_20261227223629_44_94.jpg` | `Weixin Image_20261227223629_44_94.webp` | Q85 |
+
+### WebP 归档 · CN-part4-photo.zip
+
+33 张，19386068 → 11794672 字节，节省 39.2%。
+
+原件 SHA-256 `12456678e3eeb502025310699a931ee05d742bbbdd2eae4e6c62c191714b199e`
+
+归档 SHA-256 `d92b249cf5c3e5fd26ffcf4f3f3318f49349051e256236114117b017e7e17558`
+
+| 原文件 | ZIP 内文件 | 编码 |
+|---|---|---|
+| `Weixin Image_20261222193327_6_94.png` | `Weixin Image_20261222193327_6_94.webp` | 无损 |
+| `Weixin Image_20261222193327_7_94.png` | `Weixin Image_20261222193327_7_94.webp` | 无损 |
+| `Weixin Image_20261222193327_8_94.png` | `Weixin Image_20261222193327_8_94.webp` | 无损 |
+| `Weixin Image_20261222193327_9_94.png` | `Weixin Image_20261222193327_9_94.webp` | 无损 |
+| `Weixin Image_20261222193327_10_94.png` | `Weixin Image_20261222193327_10_94.webp` | 无损 |
+| `Weixin Image_20261222193327_11_94.png` | `Weixin Image_20261222193327_11_94.webp` | 无损 |
+| `Weixin Image_20261222193327_12_94.png` | `Weixin Image_20261222193327_12_94.webp` | 无损 |
+| `Weixin Image_20261222204355_13_94.png` | `Weixin Image_20261222204355_13_94.webp` | 无损 |
+| `Weixin Image_20261222204355_14_94.png` | `Weixin Image_20261222204355_14_94.webp` | 无损 |
+| `Weixin Image_20261222204355_15_94.png` | `Weixin Image_20261222204355_15_94.webp` | 无损 |
+| `Weixin Image_20261222204355_16_94.png` | `Weixin Image_20261222204355_16_94.webp` | 无损 |
+| `Weixin Image_20261222204355_17_94.png` | `Weixin Image_20261222204355_17_94.webp` | 无损 |
+| `Weixin Image_20261222204355_18_94.png` | `Weixin Image_20261222204355_18_94.webp` | 无损 |
+| `Weixin Image_20261222204355_19_94.png` | `Weixin Image_20261222204355_19_94.webp` | 无损 |
+| `Weixin Image_20261222204355_20_94.png` | `Weixin Image_20261222204355_20_94.webp` | 无损 |
+| `Weixin Image_20261224172429_21_94.png` | `Weixin Image_20261224172429_21_94.webp` | 无损 |
+| `Weixin Image_20261226202122_22_94.png` | `Weixin Image_20261226202122_22_94.webp` | 无损 |
+| `Weixin Image_20261226202122_23_94.png` | `Weixin Image_20261226202122_23_94.webp` | 无损 |
+| `Weixin Image_20261226202122_24_94.png` | `Weixin Image_20261226202122_24_94.webp` | 无损 |
+| `Weixin Image_20261226202122_25_94.png` | `Weixin Image_20261226202122_25_94.webp` | 无损 |
+| `Weixin Image_20261226202122_26_94.png` | `Weixin Image_20261226202122_26_94.webp` | 无损 |
+| `Weixin Image_20261226202122_27_94.png` | `Weixin Image_20261226202122_27_94.webp` | 无损 |
+| `Weixin Image_20261226202122_28_94.png` | `Weixin Image_20261226202122_28_94.webp` | 无损 |
+| `Weixin Image_20261227221109_29_94.png` | `Weixin Image_20261227221109_29_94.webp` | 无损 |
+| `Weixin Image_20261227221109_30_94.png` | `Weixin Image_20261227221109_30_94.webp` | 无损 |
+| `Weixin Image_20261227221109_31_94.png` | `Weixin Image_20261227221109_31_94.webp` | 无损 |
+| `Weixin Image_20261227221109_32_94.png` | `Weixin Image_20261227221109_32_94.webp` | 无损 |
+| `Weixin Image_20261227223138_33_94.png` | `Weixin Image_20261227223138_33_94.webp` | 无损 |
+| `Weixin Image_20261227223138_34_94.png` | `Weixin Image_20261227223138_34_94.webp` | 无损 |
+| `Weixin Image_20261227223138_35_94.png` | `Weixin Image_20261227223138_35_94.webp` | 无损 |
+| `Weixin Image_20261227223138_36_94.png` | `Weixin Image_20261227223138_36_94.webp` | 无损 |
+| `Weixin Image_20261227223138_37_94.png` | `Weixin Image_20261227223138_37_94.webp` | 无损 |
+| `Weixin Image_20261227223552_38_94.jpg` | `Weixin Image_20261227223552_38_94.webp` | Q85 |
