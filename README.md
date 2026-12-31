@@ -12,9 +12,9 @@
 
 | 科目 | 学习进度与安排 | 已归档笔记 |
 |---|---|---|
-| 数学二 | 高数到反常积分，复盘定积分应用。2027 年 1 月启动线代 | 高数 P1–P5，已整理到定积分 |
+| 数学二 | 高数到定积分应用，反常积分完成。2027 年 1 月启动线代 | 高数 P1–P6，已整理到定积分应用 |
 | 408 · 数据结构 | 基础一轮完成，二刷排序与查找选择题 | P1–P4，覆盖第 1–8 章 |
-| 408 · 计网 | 学到数据链路层，下一步进入网络层 | P1 概述与性能指标，P2 物理层 |
+| 408 · 计网 | 数据链路层完成，下一步进入网络层 | P1 概述与性能指标，P2 物理层，P3 数据链路层 |
 | 408 · OS 与计组 | 2027 年 2 月启动 OS，3 月启动计组，5 月强化计组 | [操作系统](04_408/03_Operating_System/README.md)和[计组](04_408/02_Computer_Organization/README.md)仅有学科规则 |
 | 英语二 | 每天 100 词、2 个长难句，2027 年 3 月开始真题阅读 | 词汇、短语、句法、阅读片段与发音。写作目录预留 |
 | 政治 | 2027 年 7 月启动考纲复习 | [通史读书笔记](01_Politics/00_Readings/POL-C01-Intro-Reading.md)仅计兴趣阅读 |
@@ -27,13 +27,15 @@
 | 高数 P2 · 导数与微分 | [知识主干](03_Math/01_Calculus/MATH-P2-Knowledge.md) ↔ [解题推演](03_Math/01_Calculus/MATH-P2-Exercises.md) |
 | 高数 P3 · 微分中值定理与导数应用 | [知识主干](03_Math/01_Calculus/MATH-P3-Knowledge.md) ↔ [解题推演](03_Math/01_Calculus/MATH-P3-Exercises.md) |
 | 高数 P4 · 不定积分 | [知识主干](03_Math/01_Calculus/MATH-P4-Knowledge.md) ↔ [解题推演](03_Math/01_Calculus/MATH-P4-Exercises.md) |
-| 高数 P5 · 定积分 | [知识主干](03_Math/01_Calculus/MATH-P5-Knowledge.md) ↔ [解题推演](03_Math/01_Calculus/MATH-P5-Exercises.md) |
+| 高数 P5 · 定积分与反常积分 | [知识主干](03_Math/01_Calculus/MATH-P5-Knowledge.md) ↔ [解题推演](03_Math/01_Calculus/MATH-P5-Exercises.md) |
+| 高数 P6 · 定积分应用 | [知识主干](03_Math/01_Calculus/MATH-P6-Knowledge.md) ↔ [解题推演](03_Math/01_Calculus/MATH-P6-Exercises.md) |
 | 数据结构 P1 · 第 1–4 章基础 | [知识主干](04_408/01_Data_Structure/DS-P1-Knowledge.md) ↔ [代码与习题](04_408/01_Data_Structure/DS-P1-Code-Exercises.md) |
 | 数据结构 P2 · 树与图 | [知识主干](04_408/01_Data_Structure/DS-P2-Knowledge.md) ↔ [代码与习题](04_408/01_Data_Structure/DS-P2-Code-Exercises.md) |
 | 数据结构 P3 · 查找 | [知识主干](04_408/01_Data_Structure/DS-P3-Knowledge.md) ↔ [代码与习题](04_408/01_Data_Structure/DS-P3-Code-Exercises.md) |
 | 数据结构 P4 · 排序 | [知识主干](04_408/01_Data_Structure/DS-P4-Knowledge.md) ↔ [代码与习题](04_408/01_Data_Structure/DS-P4-Code-Exercises.md) |
 | 计网 P1 · 概述、交换与时延 | [知识主干](04_408/04_Computer_Network/CN-P1-Knowledge.md) ↔ [解题推演](04_408/04_Computer_Network/CN-P1-Exercises.md) |
 | 计网 P2 · 物理层 | [知识主干](04_408/04_Computer_Network/CN-P2-Knowledge.md) ↔ [解题推演](04_408/04_Computer_Network/CN-P2-Exercises.md) |
+| 计网 P3 · 数据链路层 | [知识主干](04_408/04_Computer_Network/CN-P3-Knowledge.md) ↔ [解题推演](04_408/04_Computer_Network/CN-P3-Exercises.md) |
 | 复习英语 | [英语导航](02_English/EN-MOC.md) · [单词](02_English/01_Vocabulary/EN-Vocabulary.md) · [短语](02_English/01_Vocabulary/EN-Vocabulary-Phrases.md) · [语法知识](02_English/02_Syntax/EN-Syntax-Knowledge.md) · [语法专题](02_English/02_Syntax/EN-Syntax-Topics.md) · [例句与练习](02_English/02_Syntax/EN-Syntax.md) · [阅读基础](02_English/03_Reading/EN-Reading-Foundation.md) · [发音](02_English/05_Context_Boost/EN-Context-Boost.md) |
 
 **原图清单**　[高数](00_Assets/screenshots/math/CCS/manifest.md) · [数据结构](00_Assets/screenshots/408/DS/manifest.md) · [计网](00_Assets/screenshots/408/CN/manifest.md) · [英语](00_Assets/screenshots/english/manifest.md)
